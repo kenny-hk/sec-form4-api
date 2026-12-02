@@ -1,11 +1,35 @@
 {
   "ticker": "FDX",
-  "last_updated": "2026-11-30T20:58:14.219443",
+  "last_updated": "2026-12-02T05:32:23.915490",
   "retention_years": 3,
-  "count": 1,
+  "count": 3,
   "transactions": [
     {
-      "id": 179,
+      "id": 20,
+      "issuer_name": "FEDEX CORP",
+      "reporting_owner": "JACKSON JAMERE",
+      "reporting_owner_cik": "0001601813",
+      "reporting_owner_position": "EVP - Chief Financial Officer",
+      "transaction_date": "2026-11-30",
+      "transaction_shares": "18385",
+      "transaction_price": "0",
+      "transaction_type": "A",
+      "shares_after_transaction": "18385"
+    },
+    {
+      "id": 21,
+      "issuer_name": "FEDEX CORP",
+      "reporting_owner": "Boyle Katherine M",
+      "reporting_owner_cik": "0002166124",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-11-30",
+      "transaction_shares": "315",
+      "transaction_price": "0",
+      "transaction_type": "A",
+      "shares_after_transaction": "315"
+    },
+    {
+      "id": 22,
       "issuer_name": "FEDEX CORP",
       "reporting_owner": "Smith Richard W",
       "reporting_owner_cik": "0001944623",

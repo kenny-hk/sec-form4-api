@@ -2,32 +2,44 @@
   "ticker": "REGN",
   "year": 2026,
   "quarter": 4,
-  "last_updated": "2026-11-30T20:58:14.219443",
-  "count": 2,
+  "last_updated": "2026-12-02T05:32:23.915490",
+  "count": 3,
   "transactions": [
     {
-      "id": 183,
+      "id": 26,
+      "issuer_name": "REGENERON PHARMACEUTICALS, INC.",
+      "reporting_owner": "SING GEORGE L",
+      "reporting_owner_cik": "0001225471",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-11-27",
+      "transaction_shares": "1150",
+      "transaction_price": "990.5",
+      "transaction_type": "S",
+      "shares_after_transaction": "21997"
+    },
+    {
+      "id": 25,
       "issuer_name": "REGENERON PHARMACEUTICALS, INC.",
       "reporting_owner": "SCHLEIFER LEONARD S",
       "reporting_owner_cik": "0001218629",
       "reporting_owner_position": "Bd. Co-Chair, President & CEO",
-      "transaction_date": "2026-11-20",
-      "transaction_shares": "11330",
-      "transaction_price": "0.0",
-      "transaction_type": "G",
-      "shares_after_transaction": "0"
+      "transaction_date": "2026-11-25",
+      "transaction_shares": "146815",
+      "transaction_price": "381.92",
+      "transaction_type": "M",
+      "shares_after_transaction": "348427"
     },
     {
-      "id": 184,
+      "id": 27,
       "issuer_name": "REGENERON PHARMACEUTICALS, INC.",
       "reporting_owner": "YANCOPOULOS GEORGE",
       "reporting_owner_cik": "0001226690",
       "reporting_owner_position": "Bd. Co-Chair, President & CSO",
-      "transaction_date": "2026-11-20",
-      "transaction_shares": "9065",
-      "transaction_price": "0.0",
-      "transaction_type": "G",
-      "shares_after_transaction": "0"
+      "transaction_date": "2026-11-25",
+      "transaction_shares": "146815",
+      "transaction_price": "381.92",
+      "transaction_type": "M",
+      "shares_after_transaction": "769906"
     }
   ]
 }

@@ -2,11 +2,23 @@
   "ticker": "WMT",
   "year": 2026,
   "quarter": 4,
-  "last_updated": "2026-11-30T20:58:14.219443",
-  "count": 4,
+  "last_updated": "2026-12-02T05:32:23.915490",
+  "count": 2,
   "transactions": [
     {
-      "id": 226,
+      "id": 13,
+      "issuer_name": "Walmart Inc.",
+      "reporting_owner": "Kumar Suresh",
+      "reporting_owner_cik": "0001781198",
+      "reporting_owner_position": "Chief Technology Officer",
+      "transaction_date": "2026-11-27",
+      "transaction_shares": "33268",
+      "transaction_price": "131.86",
+      "transaction_type": "S",
+      "shares_after_transaction": "1598955.13"
+    },
+    {
+      "id": 12,
       "issuer_name": "Walmart Inc.",
       "reporting_owner": "Milum Dwayne M",
       "reporting_owner_cik": "0002110643",
@@ -16,42 +28,6 @@
       "transaction_price": "129.265",
       "transaction_type": "S",
       "shares_after_transaction": "42979.236"
-    },
-    {
-      "id": 225,
-      "issuer_name": "Walmart Inc.",
-      "reporting_owner": "Furner John R.",
-      "reporting_owner_cik": "0001696737",
-      "reporting_owner_position": "President & CEO",
-      "transaction_date": "2026-11-20",
-      "transaction_shares": "400",
-      "transaction_price": "127.4925",
-      "transaction_type": "S",
-      "shares_after_transaction": "634389.9633"
-    },
-    {
-      "id": 223,
-      "issuer_name": "Walmart Inc.",
-      "reporting_owner": "Nicholas Christopher James",
-      "reporting_owner_cik": "0001992808",
-      "reporting_owner_position": "Executive Vice President",
-      "transaction_date": "2026-11-19",
-      "transaction_shares": "90",
-      "transaction_price": "123.45",
-      "transaction_type": "S",
-      "shares_after_transaction": "563263.269"
-    },
-    {
-      "id": 224,
-      "issuer_name": "Walmart Inc.",
-      "reporting_owner": "Bartlett Daniel J",
-      "reporting_owner_cik": "0001579299",
-      "reporting_owner_position": "Executive Vice President",
-      "transaction_date": "2026-11-19",
-      "transaction_shares": "18900",
-      "transaction_price": "127.36",
-      "transaction_type": "S",
-      "shares_after_transaction": "596112.533"
     }
   ]
 }

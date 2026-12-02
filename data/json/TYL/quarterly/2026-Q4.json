@@ -2,11 +2,23 @@
   "ticker": "TYL",
   "year": 2026,
   "quarter": 4,
-  "last_updated": "2026-11-30T20:58:14.219443",
-  "count": 3,
+  "last_updated": "2026-12-02T05:32:23.915490",
+  "count": 2,
   "transactions": [
     {
-      "id": 113,
+      "id": 215,
+      "issuer_name": "TYLER TECHNOLOGIES INC",
+      "reporting_owner": "MILLER BRIAN K",
+      "reporting_owner_cik": "0001086072",
+      "reporting_owner_position": "Executive VP and CFO",
+      "transaction_date": "2026-11-25",
+      "transaction_shares": "2669.165",
+      "transaction_price": "421.505",
+      "transaction_type": "S",
+      "shares_after_transaction": "22924.8388"
+    },
+    {
+      "id": 214,
       "issuer_name": "TYLER TECHNOLOGIES INC",
       "reporting_owner": "Diaz-Pedrosa Abigail Marshall",
       "reporting_owner_cik": "0002069267",
@@ -16,30 +28,6 @@
       "transaction_price": "345.87",
       "transaction_type": "M",
       "shares_after_transaction": "6037.2678"
-    },
-    {
-      "id": 112,
-      "issuer_name": "TYLER TECHNOLOGIES INC",
-      "reporting_owner": "MOORE H LYNN JR",
-      "reporting_owner_cik": "0001250902",
-      "reporting_owner_position": "President and CEO",
-      "transaction_date": "2026-11-20",
-      "transaction_shares": "20000",
-      "transaction_price": "205.66",
-      "transaction_type": "M",
-      "shares_after_transaction": "120391.8394"
-    },
-    {
-      "id": 114,
-      "issuer_name": "TYLER TECHNOLOGIES INC",
-      "reporting_owner": "MILLER BRIAN K",
-      "reporting_owner_cik": "0001086072",
-      "reporting_owner_position": "Executive VP and CFO",
-      "transaction_date": "2026-11-19",
-      "transaction_shares": "289",
-      "transaction_price": "345.87",
-      "transaction_type": "M",
-      "shares_after_transaction": "25594.0038"
     }
   ]
 }

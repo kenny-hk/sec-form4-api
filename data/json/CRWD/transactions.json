@@ -1,11 +1,23 @@
 {
   "ticker": "CRWD",
-  "last_updated": "2026-11-30T20:58:14.219443",
+  "last_updated": "2026-12-02T05:32:23.915490",
   "retention_years": 3,
   "count": 2,
   "transactions": [
     {
-      "id": 66,
+      "id": 50,
+      "issuer_name": "CrowdStrike Holdings, Inc.",
+      "reporting_owner": "Kurtz George",
+      "reporting_owner_cik": "0001778564",
+      "reporting_owner_position": "PRESIDENT AND CEO",
+      "transaction_date": "2026-11-25",
+      "transaction_shares": "139",
+      "transaction_price": "195.68",
+      "transaction_type": "S",
+      "shares_after_transaction": "7142970"
+    },
+    {
+      "id": 49,
       "issuer_name": "CrowdStrike Holdings, Inc.",
       "reporting_owner": "Kurtz George",
       "reporting_owner_cik": "0001778564",
@@ -15,18 +27,6 @@
       "transaction_price": "201.22",
       "transaction_type": "S",
       "shares_after_transaction": "7162851"
-    },
-    {
-      "id": 65,
-      "issuer_name": "CrowdStrike Holdings, Inc.",
-      "reporting_owner": "Kurtz George",
-      "reporting_owner_cik": "0001778564",
-      "reporting_owner_position": "PRESIDENT AND CEO",
-      "transaction_date": "2026-11-19",
-      "transaction_shares": "636",
-      "transaction_price": "241.54",
-      "transaction_type": "S",
-      "shares_after_transaction": "7182473"
     }
   ]
 }

@@ -2,20 +2,32 @@
   "ticker": "MSFT",
   "year": 2026,
   "quarter": 4,
-  "last_updated": "2026-11-23T20:02:39.755066",
-  "count": 1,
+  "last_updated": "2026-12-02T05:32:23.915490",
+  "count": 2,
   "transactions": [
     {
-      "id": 308,
+      "id": 57,
+      "issuer_name": "MICROSOFT CORP",
+      "reporting_owner": "Jolla Alice L.",
+      "reporting_owner_cik": "0001819285",
+      "reporting_owner_position": "Chief Accounting Officer",
+      "transaction_date": "2026-11-30",
+      "transaction_shares": "442.395",
+      "transaction_price": "492.85",
+      "transaction_type": "F",
+      "shares_after_transaction": "80676.7146"
+    },
+    {
+      "id": 58,
       "issuer_name": "MICROSOFT CORP",
       "reporting_owner": "Coleman Amy",
       "reporting_owner_cik": "0002062356",
       "reporting_owner_position": "EVP, Chief Human Resources Off",
-      "transaction_date": "2026-11-16",
-      "transaction_shares": "89.044",
-      "transaction_price": "523.88",
+      "transaction_date": "2026-11-30",
+      "transaction_shares": "449.257",
+      "transaction_price": "492.85",
       "transaction_type": "F",
-      "shares_after_transaction": "50836.4151"
+      "shares_after_transaction": "50387.1581"
     }
   ]
 }

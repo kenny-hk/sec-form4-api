@@ -1,11 +1,23 @@
 {
   "ticker": "EBAY",
-  "last_updated": "2026-11-30T20:58:14.219443",
+  "last_updated": "2026-12-02T05:32:23.915490",
   "retention_years": 3,
-  "count": 3,
+  "count": 2,
   "transactions": [
     {
-      "id": 110,
+      "id": 191,
+      "issuer_name": "EBAY INC",
+      "reporting_owner": "Boone Cornelius",
+      "reporting_owner_cik": "0001845827",
+      "reporting_owner_position": "SVP, Chief People Officer",
+      "transaction_date": "2026-11-27",
+      "transaction_shares": "5518",
+      "transaction_price": "114.77",
+      "transaction_type": "S",
+      "shares_after_transaction": "69184"
+    },
+    {
+      "id": 192,
       "issuer_name": "EBAY INC",
       "reporting_owner": "IANNONE JAMIE",
       "reporting_owner_cik": "0001495849",
@@ -15,30 +27,6 @@
       "transaction_price": "115.07",
       "transaction_type": "S",
       "shares_after_transaction": "192132"
-    },
-    {
-      "id": 108,
-      "issuer_name": "EBAY INC",
-      "reporting_owner": "Rawashdeh Mazen",
-      "reporting_owner_cik": "0001754322",
-      "reporting_owner_position": "SVP, Chief Technology Officer",
-      "transaction_date": "2026-11-20",
-      "transaction_shares": "38288",
-      "transaction_price": "0",
-      "transaction_type": "M",
-      "shares_after_transaction": "75252"
-    },
-    {
-      "id": 109,
-      "issuer_name": "EBAY INC",
-      "reporting_owner": "Sweetnam Jordan Douglas Bradley",
-      "reporting_owner_cik": "0002067199",
-      "reporting_owner_position": "SVP, Chief Commercial Officer",
-      "transaction_date": "2026-11-20",
-      "transaction_shares": "49557",
-      "transaction_price": "0",
-      "transaction_type": "M",
-      "shares_after_transaction": "90390"
     }
   ]
 }
