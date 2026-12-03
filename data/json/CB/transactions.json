@@ -1,11 +1,23 @@
 {
   "ticker": "CB",
-  "last_updated": "2026-12-02T05:32:23.915490",
+  "last_updated": "2026-12-03T09:58:02.712907",
   "retention_years": 3,
-  "count": 2,
+  "count": 3,
   "transactions": [
     {
-      "id": 238,
+      "id": 297,
+      "issuer_name": "Chubb Ltd",
+      "reporting_owner": "Steimer Olivier",
+      "reporting_owner_cik": "0001439107",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-11-30",
+      "transaction_shares": "2000",
+      "transaction_price": "380.3901",
+      "transaction_type": "S",
+      "shares_after_transaction": "24119.51"
+    },
+    {
+      "id": 295,
       "issuer_name": "Chubb Ltd",
       "reporting_owner": "GREENBERG EVAN G",
       "reporting_owner_cik": "0001162125",
@@ -17,7 +29,7 @@
       "shares_after_transaction": "266746"
     },
     {
-      "id": 239,
+      "id": 296,
       "issuer_name": "Chubb Ltd",
       "reporting_owner": "O'Brien Frances D.",
       "reporting_owner_cik": "0001977408",

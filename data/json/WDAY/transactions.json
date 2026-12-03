@@ -1,20 +1,44 @@
 {
   "ticker": "WDAY",
-  "last_updated": "2026-10-21T13:36:44.668332",
+  "last_updated": "2026-12-03T09:58:02.712907",
   "retention_years": 3,
-  "count": 1,
+  "count": 3,
   "transactions": [
     {
-      "id": 262,
+      "id": 226,
       "issuer_name": "Workday, Inc.",
-      "reporting_owner": "Garfield Mark S.",
-      "reporting_owner_cik": "0001602315",
-      "reporting_owner_position": "Chief Accounting Officer",
-      "transaction_date": "2026-10-12",
-      "transaction_shares": "918",
-      "transaction_price": "189.45",
+      "reporting_owner": "DUFFIELD DAVID A",
+      "reporting_owner_cik": "0000938071",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-12-01",
+      "transaction_shares": "105575",
+      "transaction_price": "0",
+      "transaction_type": "C",
+      "shares_after_transaction": "210624"
+    },
+    {
+      "id": 225,
+      "issuer_name": "Workday, Inc.",
+      "reporting_owner": "Kazmaier Gerrit S",
+      "reporting_owner_cik": "0002060774",
+      "reporting_owner_position": "President, Prod. and Tech.",
+      "transaction_date": "2026-11-30",
+      "transaction_shares": "500",
+      "transaction_price": "173.126",
       "transaction_type": "S",
-      "shares_after_transaction": "69309"
+      "shares_after_transaction": "250814"
+    },
+    {
+      "id": 227,
+      "issuer_name": "Workday, Inc.",
+      "reporting_owner": "Sauer Richard Harry",
+      "reporting_owner_cik": "0001787944",
+      "reporting_owner_position": "Chief Legal Officer & Secty",
+      "transaction_date": "2026-11-30",
+      "transaction_shares": "9583",
+      "transaction_price": "180.0874",
+      "transaction_type": "S",
+      "shares_after_transaction": "158377"
     }
   ]
 }

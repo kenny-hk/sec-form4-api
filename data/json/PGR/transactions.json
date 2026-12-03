@@ -1,20 +1,32 @@
 {
   "ticker": "PGR",
-  "last_updated": "2026-11-30T20:58:14.219443",
+  "last_updated": "2026-12-03T09:58:02.712907",
   "retention_years": 3,
-  "count": 1,
+  "count": 2,
   "transactions": [
+    {
+      "id": 57,
+      "issuer_name": "PROGRESSIVE CORP/OH/",
+      "reporting_owner": "Bauer Jonathan S.",
+      "reporting_owner_cik": "0001798968",
+      "reporting_owner_position": "Chief Investment Officer",
+      "transaction_date": "2026-11-30",
+      "transaction_shares": "475",
+      "transaction_price": "0",
+      "transaction_type": "G",
+      "shares_after_transaction": "25775.345"
+    },
     {
       "id": 58,
       "issuer_name": "PROGRESSIVE CORP/OH/",
-      "reporting_owner": "Broz Steven",
-      "reporting_owner_cik": "0001665574",
-      "reporting_owner_position": "Chief Information Officer",
-      "transaction_date": "2026-11-20",
-      "transaction_shares": "1225",
-      "transaction_price": "233.39",
+      "reporting_owner": "Clawson William L. II",
+      "reporting_owner_cik": "0001898852",
+      "reporting_owner_position": "Chief Human Resources Officer",
+      "transaction_date": "2026-11-30",
+      "transaction_shares": "2733",
+      "transaction_price": "236.22",
       "transaction_type": "S",
-      "shares_after_transaction": "27581.945"
+      "shares_after_transaction": "18617.822"
     }
   ]
 }

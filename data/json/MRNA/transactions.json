@@ -1,23 +1,47 @@
 {
   "ticker": "MRNA",
-  "last_updated": "2026-12-02T05:32:23.915490",
+  "last_updated": "2026-12-03T09:58:02.712907",
   "retention_years": 3,
-  "count": 3,
+  "count": 6,
   "transactions": [
     {
-      "id": 241,
+      "id": 170,
+      "issuer_name": "Moderna, Inc.",
+      "reporting_owner": "Mock James M",
+      "reporting_owner_cik": "0001736359",
+      "reporting_owner_position": "Chief Financial Officer",
+      "transaction_date": "2026-12-01",
+      "transaction_shares": "2476",
+      "transaction_price": null,
+      "transaction_type": "M",
+      "shares_after_transaction": "63169"
+    },
+    {
+      "id": 171,
       "issuer_name": "Moderna, Inc.",
       "reporting_owner": "Klinger Shannon Thyme",
       "reporting_owner_cik": "0001866132",
       "reporting_owner_position": "Chief Legal Officer",
-      "transaction_date": "2026-11-27",
-      "transaction_shares": "773",
+      "transaction_date": "2026-12-01",
+      "transaction_shares": "2166",
       "transaction_price": null,
       "transaction_type": "M",
-      "shares_after_transaction": "82113"
+      "shares_after_transaction": "84074"
     },
     {
-      "id": 242,
+      "id": 173,
+      "issuer_name": "Moderna, Inc.",
+      "reporting_owner": "Hoge Stephen",
+      "reporting_owner_cik": "0001760669",
+      "reporting_owner_position": "President",
+      "transaction_date": "2026-12-01",
+      "transaction_shares": "9283",
+      "transaction_price": null,
+      "transaction_type": "M",
+      "shares_after_transaction": "1321434"
+    },
+    {
+      "id": 172,
       "issuer_name": "Moderna, Inc.",
       "reporting_owner": "Mock James M",
       "reporting_owner_cik": "0001736359",
@@ -29,7 +53,7 @@
       "shares_after_transaction": "60898"
     },
     {
-      "id": 243,
+      "id": 174,
       "issuer_name": "Moderna, Inc.",
       "reporting_owner": "Hoge Stephen",
       "reporting_owner_cik": "0001760669",
@@ -39,6 +63,18 @@
       "transaction_price": null,
       "transaction_type": "M",
       "shares_after_transaction": "1312531"
+    },
+    {
+      "id": 175,
+      "issuer_name": "Moderna, Inc.",
+      "reporting_owner": "Klinger Shannon Thyme",
+      "reporting_owner_cik": "0001866132",
+      "reporting_owner_position": "Chief Legal Officer",
+      "transaction_date": "2026-11-27",
+      "transaction_shares": "773",
+      "transaction_price": null,
+      "transaction_type": "M",
+      "shares_after_transaction": "82113"
     }
   ]
 }

@@ -1,32 +1,44 @@
 {
   "ticker": "VTR",
-  "last_updated": "2026-11-06T15:49:45.234441",
+  "last_updated": "2026-12-03T09:58:02.712907",
   "retention_years": 3,
-  "count": 2,
+  "count": 3,
   "transactions": [
     {
-      "id": 632,
+      "id": 336,
+      "issuer_name": "Ventas, Inc.",
+      "reporting_owner": "LUSTIG MATTHEW J",
+      "reporting_owner_cik": "0001203367",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-11-30",
+      "transaction_shares": "17.131",
+      "transaction_price": "87.56",
+      "transaction_type": "A",
+      "shares_after_transaction": "96519.198"
+    },
+    {
+      "id": 337,
       "issuer_name": "Ventas, Inc.",
       "reporting_owner": "Martino Roxanne M",
       "reporting_owner_cik": "0001676558",
       "reporting_owner_position": null,
-      "transaction_date": "2026-10-30",
-      "transaction_shares": "17.689",
-      "transaction_price": "84.80",
+      "transaction_date": "2026-11-30",
+      "transaction_shares": "17.131",
+      "transaction_price": "87.56",
       "transaction_type": "A",
-      "shares_after_transaction": "67680.963"
+      "shares_after_transaction": "67698.094"
     },
     {
-      "id": 633,
+      "id": 338,
       "issuer_name": "Ventas, Inc.",
       "reporting_owner": "Smith Maurice S",
       "reporting_owner_cik": "0001841752",
       "reporting_owner_position": null,
-      "transaction_date": "2026-10-30",
-      "transaction_shares": "17.689",
-      "transaction_price": "84.80",
+      "transaction_date": "2026-11-30",
+      "transaction_shares": "17.131",
+      "transaction_price": "87.56",
       "transaction_type": "A",
-      "shares_after_transaction": "31989.748"
+      "shares_after_transaction": "32006.879"
     }
   ]
 }

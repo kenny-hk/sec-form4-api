@@ -1,20 +1,32 @@
 {
   "ticker": "PANW",
-  "last_updated": "2026-11-30T20:58:14.219443",
+  "last_updated": "2026-12-03T09:58:02.712907",
   "retention_years": 3,
-  "count": 1,
+  "count": 2,
   "transactions": [
     {
-      "id": 138,
+      "id": 143,
       "issuer_name": "Palo Alto Networks Inc",
-      "reporting_owner": "Paul Josh D.",
-      "reporting_owner_cik": "0001882285",
-      "reporting_owner_position": "Chief Accounting Officer",
-      "transaction_date": "2026-11-20",
-      "transaction_shares": "1100",
-      "transaction_price": "358.67",
+      "reporting_owner": "Thorning-Schmidt Helle",
+      "reporting_owner_cik": "0002055370",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-12-01",
+      "transaction_shares": "99",
+      "transaction_price": "403.96",
+      "transaction_type": "F",
+      "shares_after_transaction": "5588"
+    },
+    {
+      "id": 144,
+      "issuer_name": "Palo Alto Networks Inc",
+      "reporting_owner": "GOETZ JAMES J",
+      "reporting_owner_cik": "0001219231",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-11-30",
+      "transaction_shares": "47500",
+      "transaction_price": "407.0638",
       "transaction_type": "S",
-      "shares_after_transaction": "90208"
+      "shares_after_transaction": "267080"
     }
   ]
 }
