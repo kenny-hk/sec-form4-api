@@ -1,11 +1,23 @@
 {
   "ticker": "FIX",
-  "last_updated": "2026-12-06T16:58:29.024380",
+  "last_updated": "2026-12-07T21:37:23.690355",
   "retention_years": 3,
-  "count": 2,
+  "count": 3,
   "transactions": [
     {
-      "id": 587,
+      "id": 593,
+      "issuer_name": "COMFORT SYSTEMS USA INC",
+      "reporting_owner": "SANDBROOK WILLIAM J",
+      "reporting_owner_cik": "0001527678",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-12-04",
+      "transaction_shares": "1000",
+      "transaction_price": "1185.8775",
+      "transaction_type": "S",
+      "shares_after_transaction": "6771"
+    },
+    {
+      "id": 592,
       "issuer_name": "COMFORT SYSTEMS USA INC",
       "reporting_owner": "Sasser Craig",
       "reporting_owner_cik": "0002141345",
@@ -17,7 +29,7 @@
       "shares_after_transaction": "456"
     },
     {
-      "id": 588,
+      "id": 594,
       "issuer_name": "COMFORT SYSTEMS USA INC",
       "reporting_owner": "GEORGE WILLIAM III",
       "reporting_owner_cik": "0001205073",

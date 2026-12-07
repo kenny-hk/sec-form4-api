@@ -1,7 +1,32 @@
 {
   "ticker": "TFC",
-  "last_updated": "2026-12-06T16:58:29.024380",
+  "last_updated": "2026-12-07T21:37:23.690355",
   "retention_years": 3,
-  "count": 0,
-  "transactions": []
+  "count": 2,
+  "transactions": [
+    {
+      "id": 695,
+      "issuer_name": "TRUIST FINANCIAL CORP",
+      "reporting_owner": "Powell Cynthia B",
+      "reporting_owner_cik": "0001471555",
+      "reporting_owner_position": "Corp. Controller & CAO",
+      "transaction_date": "2026-12-03",
+      "transaction_shares": "235.0000",
+      "transaction_price": "0.0000",
+      "transaction_type": "M",
+      "shares_after_transaction": "7621.0000"
+    },
+    {
+      "id": 696,
+      "issuer_name": "TRUIST FINANCIAL CORP",
+      "reporting_owner": "ROGERS WILLIAM H JR",
+      "reporting_owner_cik": "0001182002",
+      "reporting_owner_position": "Executive Chair",
+      "transaction_date": "2026-12-03",
+      "transaction_shares": "3067.0000",
+      "transaction_price": "0.0000",
+      "transaction_type": "M",
+      "shares_after_transaction": "1043603.8340"
+    }
+  ]
 }

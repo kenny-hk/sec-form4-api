@@ -1,20 +1,20 @@
 {
-  "last_updated": "2026-12-06T16:58:29.022660",
-  "count": 240,
+  "last_updated": "2026-12-07T21:37:23.688751",
+  "count": 244,
   "companies": [
+    {
+      "ticker": "CTSH",
+      "name": "COGNIZANT TECHNOLOGY SOLUTIONS CORP",
+      "transaction_count": 21,
+      "latest_transaction": "2026-12-03",
+      "earliest_transaction": "2026-12-01"
+    },
     {
       "ticker": "BG",
       "name": "Bunge Global SA",
       "transaction_count": 20,
       "latest_transaction": "2026-12-01",
       "earliest_transaction": "2026-11-25"
-    },
-    {
-      "ticker": "CTSH",
-      "name": "COGNIZANT TECHNOLOGY SOLUTIONS CORP",
-      "transaction_count": 20,
-      "latest_transaction": "2026-12-01",
-      "earliest_transaction": "2026-12-01"
     },
     {
       "ticker": "PCAR",
@@ -31,25 +31,18 @@
       "earliest_transaction": "2026-11-25"
     },
     {
+      "ticker": "RJF",
+      "name": "RAYMOND JAMES FINANCIAL INC",
+      "transaction_count": 16,
+      "latest_transaction": "2026-12-02",
+      "earliest_transaction": "2026-11-30"
+    },
+    {
       "ticker": "A",
       "name": "AGILENT TECHNOLOGIES, INC.",
       "transaction_count": 15,
       "latest_transaction": "2026-11-30",
       "earliest_transaction": "2026-11-25"
-    },
-    {
-      "ticker": "AES",
-      "name": "AES CORP",
-      "transaction_count": 15,
-      "latest_transaction": "2026-12-02",
-      "earliest_transaction": "2026-12-02"
-    },
-    {
-      "ticker": "RJF",
-      "name": "RAYMOND JAMES FINANCIAL INC",
-      "transaction_count": 15,
-      "latest_transaction": "2026-12-02",
-      "earliest_transaction": "2026-11-30"
     },
     {
       "ticker": "KMB",
@@ -64,13 +57,6 @@
       "transaction_count": 13,
       "latest_transaction": "2026-12-03",
       "earliest_transaction": "2026-11-30"
-    },
-    {
-      "ticker": "TECH",
-      "name": "BIO-TECHNE Corp",
-      "transaction_count": 13,
-      "latest_transaction": "2026-12-02",
-      "earliest_transaction": "2026-12-02"
     },
     {
       "ticker": "BDX",
@@ -106,6 +92,13 @@
       "transaction_count": 10,
       "latest_transaction": "2026-11-30",
       "earliest_transaction": "2026-11-30"
+    },
+    {
+      "ticker": "HAL",
+      "name": "HALLIBURTON CO",
+      "transaction_count": 10,
+      "latest_transaction": "2026-12-05",
+      "earliest_transaction": "2026-12-05"
     },
     {
       "ticker": "NFLX",
@@ -145,6 +138,13 @@
     {
       "ticker": "PYPL",
       "name": "PayPal Holdings, Inc.",
+      "transaction_count": 9,
+      "latest_transaction": "2026-12-03",
+      "earliest_transaction": "2026-11-30"
+    },
+    {
+      "ticker": "V",
+      "name": "VISA INC.",
       "transaction_count": 9,
       "latest_transaction": "2026-12-03",
       "earliest_transaction": "2026-11-30"
@@ -206,18 +206,25 @@
       "earliest_transaction": "2026-11-27"
     },
     {
-      "ticker": "V",
-      "name": "VISA INC.",
-      "transaction_count": 8,
-      "latest_transaction": "2026-12-03",
-      "earliest_transaction": "2026-11-30"
-    },
-    {
       "ticker": "VEEV",
       "name": "VEEVA SYSTEMS INC",
       "transaction_count": 8,
       "latest_transaction": "2026-12-01",
       "earliest_transaction": "2026-12-01"
+    },
+    {
+      "ticker": "APD",
+      "name": "Air Products & Chemicals, Inc.",
+      "transaction_count": 7,
+      "latest_transaction": "2026-12-04",
+      "earliest_transaction": "2026-12-01"
+    },
+    {
+      "ticker": "HOOD",
+      "name": "Robinhood Markets, Inc.",
+      "transaction_count": 7,
+      "latest_transaction": "2026-12-03",
+      "earliest_transaction": "2026-11-25"
     },
     {
       "ticker": "IT",
@@ -255,11 +262,11 @@
       "earliest_transaction": "2026-11-25"
     },
     {
-      "ticker": "APD",
-      "name": "Air Products & Chemicals, Inc.",
+      "ticker": "AFL",
+      "name": "AFLAC INC",
       "transaction_count": 6,
-      "latest_transaction": "2026-12-01",
-      "earliest_transaction": "2026-12-01"
+      "latest_transaction": "2026-12-03",
+      "earliest_transaction": "2026-11-25"
     },
     {
       "ticker": "CL",
@@ -297,18 +304,18 @@
       "earliest_transaction": "2026-11-25"
     },
     {
-      "ticker": "HOOD",
-      "name": "Robinhood Markets, Inc.",
-      "transaction_count": 6,
-      "latest_transaction": "2026-12-01",
-      "earliest_transaction": "2026-11-25"
-    },
-    {
       "ticker": "KEYS",
       "name": "Keysight Technologies, Inc.",
       "transaction_count": 6,
       "latest_transaction": "2026-12-01",
       "earliest_transaction": "2026-11-25"
+    },
+    {
+      "ticker": "KR",
+      "name": "KROGER CO",
+      "transaction_count": 6,
+      "latest_transaction": "2026-12-04",
+      "earliest_transaction": "2026-12-04"
     },
     {
       "ticker": "NDSN",
@@ -344,13 +351,6 @@
       "transaction_count": 6,
       "latest_transaction": "2026-12-01",
       "earliest_transaction": "2026-11-27"
-    },
-    {
-      "ticker": "AFL",
-      "name": "AFLAC INC",
-      "transaction_count": 5,
-      "latest_transaction": "2026-12-02",
-      "earliest_transaction": "2026-11-25"
     },
     {
       "ticker": "APH",
@@ -402,6 +402,13 @@
       "earliest_transaction": "2026-12-01"
     },
     {
+      "ticker": "Q",
+      "name": "Qnity Electronics, Inc.",
+      "transaction_count": 5,
+      "latest_transaction": "2026-12-03",
+      "earliest_transaction": "2026-11-30"
+    },
+    {
       "ticker": "T",
       "name": "AT&T INC.",
       "transaction_count": 5,
@@ -414,6 +421,20 @@
       "transaction_count": 5,
       "latest_transaction": "2026-11-30",
       "earliest_transaction": "2026-11-26"
+    },
+    {
+      "ticker": "CHD",
+      "name": "CHURCH & DWIGHT CO INC /DE/",
+      "transaction_count": 4,
+      "latest_transaction": "2026-12-04",
+      "earliest_transaction": "2026-12-04"
+    },
+    {
+      "ticker": "COST",
+      "name": "COSTCO WHOLESALE CORP /NEW",
+      "transaction_count": 4,
+      "latest_transaction": "2026-12-04",
+      "earliest_transaction": "2026-12-04"
     },
     {
       "ticker": "CRL",
@@ -437,13 +458,6 @@
       "earliest_transaction": "2026-12-01"
     },
     {
-      "ticker": "KR",
-      "name": "KROGER CO",
-      "transaction_count": 4,
-      "latest_transaction": null,
-      "earliest_transaction": null
-    },
-    {
       "ticker": "MAR",
       "name": "MARRIOTT INTERNATIONAL INC /MD/",
       "transaction_count": 4,
@@ -456,6 +470,13 @@
       "transaction_count": 4,
       "latest_transaction": "2026-12-02",
       "earliest_transaction": "2026-11-25"
+    },
+    {
+      "ticker": "AIZ",
+      "name": "ASSURANT, INC.",
+      "transaction_count": 3,
+      "latest_transaction": "2026-12-03",
+      "earliest_transaction": "2026-12-01"
     },
     {
       "ticker": "ANET",
@@ -474,13 +495,6 @@
     {
       "ticker": "CAT",
       "name": "CATERPILLAR INC",
-      "transaction_count": 3,
-      "latest_transaction": null,
-      "earliest_transaction": null
-    },
-    {
-      "ticker": "CHD",
-      "name": "CHURCH & DWIGHT CO INC /DE/",
       "transaction_count": 3,
       "latest_transaction": null,
       "earliest_transaction": null
@@ -521,6 +535,13 @@
       "earliest_transaction": "2026-11-25"
     },
     {
+      "ticker": "FIX",
+      "name": "COMFORT SYSTEMS USA INC",
+      "transaction_count": 3,
+      "latest_transaction": "2026-12-04",
+      "earliest_transaction": "2026-12-01"
+    },
+    {
       "ticker": "GIS",
       "name": "GENERAL MILLS INC",
       "transaction_count": 3,
@@ -532,6 +553,20 @@
       "name": "GENERAC HOLDINGS INC.",
       "transaction_count": 3,
       "latest_transaction": "2026-12-01",
+      "earliest_transaction": "2026-11-27"
+    },
+    {
+      "ticker": "GRMN",
+      "name": "GARMIN LTD",
+      "transaction_count": 3,
+      "latest_transaction": "2026-12-04",
+      "earliest_transaction": "2026-11-30"
+    },
+    {
+      "ticker": "HSY",
+      "name": "HERSHEY CO",
+      "transaction_count": 3,
+      "latest_transaction": "2026-12-03",
       "earliest_transaction": "2026-11-27"
     },
     {
@@ -584,11 +619,11 @@
       "earliest_transaction": "2026-11-30"
     },
     {
-      "ticker": "Q",
-      "name": "Qnity Electronics, Inc.",
+      "ticker": "RKT",
+      "name": "Rocket Companies, Inc.",
       "transaction_count": 3,
-      "latest_transaction": "2026-12-02",
-      "earliest_transaction": "2026-11-30"
+      "latest_transaction": "2026-12-04",
+      "earliest_transaction": "2026-12-01"
     },
     {
       "ticker": "SNDK",
@@ -602,6 +637,20 @@
       "name": "Seagate Technology Holdings plc",
       "transaction_count": 3,
       "latest_transaction": "2026-12-02",
+      "earliest_transaction": "2026-12-01"
+    },
+    {
+      "ticker": "TFC",
+      "name": "TRUIST FINANCIAL CORP",
+      "transaction_count": 3,
+      "latest_transaction": "2026-12-03",
+      "earliest_transaction": "2026-12-03"
+    },
+    {
+      "ticker": "TMO",
+      "name": "THERMO FISHER SCIENTIFIC INC.",
+      "transaction_count": 3,
+      "latest_transaction": "2026-12-03",
       "earliest_transaction": "2026-12-01"
     },
     {
@@ -619,10 +668,24 @@
       "earliest_transaction": "2026-11-30"
     },
     {
+      "ticker": "VMRK",
+      "name": "VIVMARK RESIDENTIAL",
+      "transaction_count": 3,
+      "latest_transaction": "2026-12-03",
+      "earliest_transaction": "2026-12-01"
+    },
+    {
       "ticker": "VTR",
       "name": "Ventas, Inc.",
       "transaction_count": 3,
       "latest_transaction": "2026-11-30",
+      "earliest_transaction": "2026-11-30"
+    },
+    {
+      "ticker": "WAB",
+      "name": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+      "transaction_count": 3,
+      "latest_transaction": "2026-12-04",
       "earliest_transaction": "2026-11-30"
     },
     {
@@ -738,13 +801,6 @@
       "earliest_transaction": "2026-11-30"
     },
     {
-      "ticker": "FIX",
-      "name": "COMFORT SYSTEMS USA INC",
-      "transaction_count": 2,
-      "latest_transaction": "2026-12-01",
-      "earliest_transaction": "2026-12-01"
-    },
-    {
       "ticker": "GE",
       "name": "GENERAL ELECTRIC CO",
       "transaction_count": 2,
@@ -773,20 +829,6 @@
       "earliest_transaction": "2026-12-03"
     },
     {
-      "ticker": "GRMN",
-      "name": "GARMIN LTD",
-      "transaction_count": 2,
-      "latest_transaction": "2026-12-04",
-      "earliest_transaction": "2026-11-30"
-    },
-    {
-      "ticker": "HSY",
-      "name": "HERSHEY CO",
-      "transaction_count": 2,
-      "latest_transaction": "2026-11-30",
-      "earliest_transaction": "2026-11-27"
-    },
-    {
       "ticker": "LEN, LEN.B",
       "name": "LENNAR CORP /NEW/",
       "transaction_count": 2,
@@ -805,6 +847,13 @@
       "name": "MICROSOFT CORP",
       "transaction_count": 2,
       "latest_transaction": "2026-11-30",
+      "earliest_transaction": "2026-11-30"
+    },
+    {
+      "ticker": "NDAQ",
+      "name": "NASDAQ, INC.",
+      "transaction_count": 2,
+      "latest_transaction": "2026-12-03",
       "earliest_transaction": "2026-11-30"
     },
     {
@@ -892,32 +941,11 @@
       "earliest_transaction": "2026-12-01"
     },
     {
-      "ticker": "TMO",
-      "name": "THERMO FISHER SCIENTIFIC INC.",
-      "transaction_count": 2,
-      "latest_transaction": "2026-12-02",
-      "earliest_transaction": "2026-12-01"
-    },
-    {
-      "ticker": "VMRK",
-      "name": "VIVMARK RESIDENTIAL",
-      "transaction_count": 2,
-      "latest_transaction": "2026-12-02",
-      "earliest_transaction": "2026-12-01"
-    },
-    {
       "ticker": "VRSN",
       "name": "VERISIGN INC/CA",
       "transaction_count": 2,
       "latest_transaction": "2026-12-01",
       "earliest_transaction": "2026-12-01"
-    },
-    {
-      "ticker": "WAB",
-      "name": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
-      "transaction_count": 2,
-      "latest_transaction": "2026-12-01",
-      "earliest_transaction": "2026-11-30"
     },
     {
       "ticker": "WEC",
@@ -981,13 +1009,6 @@
       "transaction_count": 1,
       "latest_transaction": "2026-12-02",
       "earliest_transaction": "2026-12-02"
-    },
-    {
-      "ticker": "AIZ",
-      "name": "ASSURANT, INC.",
-      "transaction_count": 1,
-      "latest_transaction": "2026-12-01",
-      "earliest_transaction": "2026-12-01"
     },
     {
       "ticker": "ALGN",
@@ -1431,13 +1452,6 @@
       "earliest_transaction": "2026-11-30"
     },
     {
-      "ticker": "NDAQ",
-      "name": "NASDAQ, INC.",
-      "transaction_count": 1,
-      "latest_transaction": "2026-11-30",
-      "earliest_transaction": "2026-11-30"
-    },
-    {
       "ticker": "NI",
       "name": "NISOURCE INC.",
       "transaction_count": 1,
@@ -1571,6 +1585,13 @@
       "earliest_transaction": "2026-12-02"
     },
     {
+      "ticker": "SN",
+      "name": "SharkNinja, Inc.",
+      "transaction_count": 1,
+      "latest_transaction": "2026-12-01",
+      "earliest_transaction": "2026-12-01"
+    },
+    {
       "ticker": "SO",
       "name": "SOUTHERN CO",
       "transaction_count": 1,
@@ -1606,6 +1627,13 @@
       "earliest_transaction": "2026-12-01"
     },
     {
+      "ticker": "SYY",
+      "name": "SYSCO CORP",
+      "transaction_count": 1,
+      "latest_transaction": "2026-12-04",
+      "earliest_transaction": "2026-12-04"
+    },
+    {
       "ticker": "TEL",
       "name": "TE Connectivity plc",
       "transaction_count": 1,
@@ -1618,13 +1646,6 @@
       "transaction_count": 1,
       "latest_transaction": "2026-12-01",
       "earliest_transaction": "2026-12-01"
-    },
-    {
-      "ticker": "TFC",
-      "name": "TRUIST FINANCIAL CORP",
-      "transaction_count": 1,
-      "latest_transaction": null,
-      "earliest_transaction": null
     },
     {
       "ticker": "TYL",
@@ -1667,6 +1688,13 @@
       "transaction_count": 1,
       "latest_transaction": "2026-11-30",
       "earliest_transaction": "2026-11-30"
+    },
+    {
+      "ticker": "WM",
+      "name": "WASTE MANAGEMENT INC",
+      "transaction_count": 1,
+      "latest_transaction": "2026-12-07",
+      "earliest_transaction": "2026-12-07"
     },
     {
       "ticker": "WY",
