@@ -1,11 +1,11 @@
 {
   "ticker": "GEN",
-  "last_updated": "2026-12-07T21:37:23.690355",
+  "last_updated": "2026-12-08T20:11:45.338470",
   "retention_years": 3,
-  "count": 1,
+  "count": 2,
   "transactions": [
     {
-      "id": 517,
+      "id": 513,
       "issuer_name": "Gen Digital Inc.",
       "reporting_owner": "Vlcek Ondrej",
       "reporting_owner_cik": "0001911039",
@@ -15,6 +15,18 @@
       "transaction_price": "32.12",
       "transaction_type": "S",
       "shares_after_transaction": "3091691"
+    },
+    {
+      "id": 514,
+      "issuer_name": "Gen Digital Inc.",
+      "reporting_owner": "KO BRYAN SEUK",
+      "reporting_owner_cik": "0001800741",
+      "reporting_owner_position": "COO, CLO and Secretary",
+      "transaction_date": "2026-12-04",
+      "transaction_shares": "32284",
+      "transaction_price": "32.07",
+      "transaction_type": "S",
+      "shares_after_transaction": "711978"
     }
   ]
 }
