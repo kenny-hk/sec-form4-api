@@ -1,20 +1,80 @@
 {
   "ticker": "EW",
-  "last_updated": "2026-11-20T16:52:26.372752",
+  "last_updated": "2026-12-09T23:18:09.105316",
   "retention_years": 3,
-  "count": 1,
+  "count": 6,
   "transactions": [
     {
-      "id": 396,
+      "id": 515,
+      "issuer_name": "Edwards Lifesciences Corp",
+      "reporting_owner": "Lippis Daniel J.",
+      "reporting_owner_cik": "0002004380",
+      "reporting_owner_position": "CVP, TAVR",
+      "transaction_date": "2026-12-09",
+      "transaction_shares": "619.0000",
+      "transaction_price": "72.6800",
+      "transaction_type": "M",
+      "shares_after_transaction": "40652.9103"
+    },
+    {
+      "id": 512,
       "issuer_name": "Edwards Lifesciences Corp",
       "reporting_owner": "Dahl Andrew M.",
       "reporting_owner_cik": "0002022347",
       "reporting_owner_position": "SVP, Corporate Controller",
-      "transaction_date": "2026-11-13",
-      "transaction_shares": "101.0000",
-      "transaction_price": "105.8000",
-      "transaction_type": "F",
-      "shares_after_transaction": "14605.7777"
+      "transaction_date": "2026-12-08",
+      "transaction_shares": "189.0000",
+      "transaction_price": "107.9350",
+      "transaction_type": "S",
+      "shares_after_transaction": "14416.7777"
+    },
+    {
+      "id": 513,
+      "issuer_name": "Edwards Lifesciences Corp",
+      "reporting_owner": "Zovighian Bernard J",
+      "reporting_owner_cik": "0001665141",
+      "reporting_owner_position": "CEO",
+      "transaction_date": "2026-12-08",
+      "transaction_shares": "23100.0000",
+      "transaction_price": "72.6800",
+      "transaction_type": "M",
+      "shares_after_transaction": "121945.0000"
+    },
+    {
+      "id": 514,
+      "issuer_name": "Edwards Lifesciences Corp",
+      "reporting_owner": "Markowitz Wayne",
+      "reporting_owner_cik": "0001991414",
+      "reporting_owner_position": "CVP, JAPAC",
+      "transaction_date": "2026-12-08",
+      "transaction_shares": "1798.0000",
+      "transaction_price": "107.6500",
+      "transaction_type": "S",
+      "shares_after_transaction": "17572.5581"
+    },
+    {
+      "id": 516,
+      "issuer_name": "Edwards Lifesciences Corp",
+      "reporting_owner": "Chopra Daveen",
+      "reporting_owner_cik": "0001740963",
+      "reporting_owner_position": "CVP, TMTT, Surgical & IHFM",
+      "transaction_date": "2026-12-08",
+      "transaction_shares": "5000.0000",
+      "transaction_price": "107.4303",
+      "transaction_type": "S",
+      "shares_after_transaction": "38926.0000"
+    },
+    {
+      "id": 517,
+      "issuer_name": "Edwards Lifesciences Corp",
+      "reporting_owner": "STONE HEISZ LESLIE",
+      "reporting_owner_cik": "0001235408",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-12-08",
+      "transaction_shares": "3099.0000",
+      "transaction_price": "72.6133",
+      "transaction_type": "M",
+      "shares_after_transaction": "37298.0000"
     }
   ]
 }

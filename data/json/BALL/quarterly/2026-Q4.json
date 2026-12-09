@@ -2,11 +2,23 @@
   "ticker": "BALL",
   "year": 2026,
   "quarter": 4,
-  "last_updated": "2026-12-08T20:11:45.338470",
+  "last_updated": "2026-12-09T23:18:09.105316",
   "count": 2,
   "transactions": [
     {
-      "id": 549,
+      "id": 615,
+      "issuer_name": "BALL Corp",
+      "reporting_owner": "Carey Nate C",
+      "reporting_owner_cik": "0001724475",
+      "reporting_owner_position": "Vice President & Controller",
+      "transaction_date": "2026-12-08",
+      "transaction_shares": "8746",
+      "transaction_price": "50.78",
+      "transaction_type": "M",
+      "shares_after_transaction": "10434"
+    },
+    {
+      "id": 616,
       "issuer_name": "BALL Corp",
       "reporting_owner": "Causey Carey",
       "reporting_owner_cik": "0002009451",
@@ -16,18 +28,6 @@
       "transaction_price": "38.75",
       "transaction_type": "M",
       "shares_after_transaction": "32029.4837"
-    },
-    {
-      "id": 550,
-      "issuer_name": "BALL Corp",
-      "reporting_owner": "Rabbitt Daniel J.",
-      "reporting_owner_cik": "0002074469",
-      "reporting_owner_position": "S.V.P &  C.F.O",
-      "transaction_date": "2026-11-27",
-      "transaction_shares": "436",
-      "transaction_price": "38.75",
-      "transaction_type": "M",
-      "shares_after_transaction": "28319.1391"
     }
   ]
 }

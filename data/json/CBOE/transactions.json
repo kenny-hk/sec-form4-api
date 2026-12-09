@@ -1,20 +1,32 @@
 {
   "ticker": "CBOE",
-  "last_updated": "2026-11-27T18:06:14.902148",
+  "last_updated": "2026-12-09T23:18:09.105316",
   "retention_years": 3,
-  "count": 1,
+  "count": 2,
   "transactions": [
     {
-      "id": 320,
+      "id": 677,
       "issuer_name": "Cboe Global Markets, Inc.",
-      "reporting_owner": "Froetscher Janet P",
-      "reporting_owner_cik": "0001493848",
+      "reporting_owner": "Stoddard Thomas D",
+      "reporting_owner_cik": "0002076280",
       "reporting_owner_position": null,
-      "transaction_date": "2026-11-18",
-      "transaction_shares": "1448",
-      "transaction_price": "363.04",
-      "transaction_type": "S",
-      "shares_after_transaction": "11422"
+      "transaction_date": "2026-12-04",
+      "transaction_shares": "236",
+      "transaction_price": "0.00",
+      "transaction_type": "A",
+      "shares_after_transaction": "236"
+    },
+    {
+      "id": 678,
+      "issuer_name": "Cboe Global Markets, Inc.",
+      "reporting_owner": "Mehta Japan",
+      "reporting_owner_cik": "0002053625",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-12-04",
+      "transaction_shares": "236",
+      "transaction_price": "0.00",
+      "transaction_type": "A",
+      "shares_after_transaction": "236"
     }
   ]
 }

@@ -2,11 +2,23 @@
   "ticker": "DXCM",
   "year": 2026,
   "quarter": 4,
-  "last_updated": "2026-12-08T20:11:45.338470",
+  "last_updated": "2026-12-09T23:18:09.105316",
   "count": 2,
   "transactions": [
     {
-      "id": 233,
+      "id": 254,
+      "issuer_name": "DEXCOM INC",
+      "reporting_owner": "Malady Kyle",
+      "reporting_owner_cik": "0001760581",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-12-08",
+      "transaction_shares": "1100",
+      "transaction_price": "75.94",
+      "transaction_type": "S",
+      "shares_after_transaction": "24942"
+    },
+    {
+      "id": 255,
       "issuer_name": "DEXCOM INC",
       "reporting_owner": "Malady Kyle",
       "reporting_owner_cik": "0001760581",
@@ -16,18 +28,6 @@
       "transaction_price": "82.93",
       "transaction_type": "S",
       "shares_after_transaction": "26042"
-    },
-    {
-      "id": 234,
-      "issuer_name": "DEXCOM INC",
-      "reporting_owner": "Stern Sadie",
-      "reporting_owner_cik": "0001797971",
-      "reporting_owner_position": "EVP Chief People & Culture Off",
-      "transaction_date": "2026-11-27",
-      "transaction_shares": "2565",
-      "transaction_price": "85.47",
-      "transaction_type": "S",
-      "shares_after_transaction": "116897"
     }
   ]
 }
