@@ -1,11 +1,23 @@
 {
   "ticker": "WAB",
-  "last_updated": "2026-12-09T23:18:09.105316",
+  "last_updated": "2026-12-11T01:16:41.125693",
   "retention_years": 3,
-  "count": 4,
+  "count": 3,
   "transactions": [
     {
-      "id": 102,
+      "id": 85,
+      "issuer_name": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+      "reporting_owner": "Schweitzer Pascal",
+      "reporting_owner_cik": "0001767838",
+      "reporting_owner_position": "President Transit",
+      "transaction_date": "2026-12-08",
+      "transaction_shares": "1333",
+      "transaction_price": "293.385",
+      "transaction_type": "S",
+      "shares_after_transaction": "18608"
+    },
+    {
+      "id": 86,
       "issuer_name": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
       "reporting_owner": "Mastalerz John A Jr",
       "reporting_owner_cik": "0001599216",
@@ -17,7 +29,7 @@
       "shares_after_transaction": "7343"
     },
     {
-      "id": 103,
+      "id": 87,
       "issuer_name": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
       "reporting_owner": "Gaur Sameer",
       "reporting_owner_cik": "0002109043",
@@ -27,30 +39,6 @@
       "transaction_price": "298.8901",
       "transaction_type": "S",
       "shares_after_transaction": "10265"
-    },
-    {
-      "id": 104,
-      "issuer_name": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
-      "reporting_owner": "Santana Rafael",
-      "reporting_owner_cik": "0001767799",
-      "reporting_owner_position": "President and CEO",
-      "transaction_date": "2026-12-01",
-      "transaction_shares": "36",
-      "transaction_price": "293.2333",
-      "transaction_type": "S",
-      "shares_after_transaction": "112858"
-    },
-    {
-      "id": 101,
-      "issuer_name": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
-      "reporting_owner": "DeNinno David L",
-      "reporting_owner_cik": "0001543091",
-      "reporting_owner_position": "Exec VP, General Counsel, Sec.",
-      "transaction_date": "2026-11-30",
-      "transaction_shares": "2625",
-      "transaction_price": "87.05",
-      "transaction_type": "M",
-      "shares_after_transaction": "57753"
     }
   ]
 }

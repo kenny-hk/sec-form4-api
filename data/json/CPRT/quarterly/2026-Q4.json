@@ -2,20 +2,80 @@
   "ticker": "CPRT",
   "year": 2026,
   "quarter": 4,
-  "last_updated": "2026-10-26T14:58:50.020124",
-  "count": 1,
+  "last_updated": "2026-12-11T01:16:41.125693",
+  "count": 6,
   "transactions": [
     {
-      "id": 140,
+      "id": 248,
       "issuer_name": "COPART INC",
-      "reporting_owner": "Morefield Diane M",
-      "reporting_owner_cik": "0001487292",
+      "reporting_owner": "STEARNS LEAH C",
+      "reporting_owner_cik": "0001776291",
+      "reporting_owner_position": "Chief Financial Officer",
+      "transaction_date": "2026-12-05",
+      "transaction_shares": "6000",
+      "transaction_price": "0",
+      "transaction_type": "M",
+      "shares_after_transaction": "6000"
+    },
+    {
+      "id": 247,
+      "issuer_name": "COPART INC",
+      "reporting_owner": "COHAN STEVEN D",
+      "reporting_owner_cik": "0001284107",
       "reporting_owner_position": null,
-      "transaction_date": "2026-10-15",
-      "transaction_shares": "20000",
-      "transaction_price": "27.66",
-      "transaction_type": "S",
-      "shares_after_transaction": "50000"
+      "transaction_date": "2026-12-04",
+      "transaction_shares": "100000",
+      "transaction_price": "22.15",
+      "transaction_type": "M",
+      "shares_after_transaction": "100000"
+    },
+    {
+      "id": 249,
+      "issuer_name": "COPART INC",
+      "reporting_owner": "Berger David Joel",
+      "reporting_owner_cik": "0002150391",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-12-04",
+      "transaction_shares": "1400",
+      "transaction_price": "28.285",
+      "transaction_type": "P",
+      "shares_after_transaction": "1400"
+    },
+    {
+      "id": 250,
+      "issuer_name": "COPART INC",
+      "reporting_owner": "MEEKS JAMES E",
+      "reporting_owner_cik": "0001239694",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-12-04",
+      "transaction_shares": "100000",
+      "transaction_price": "22.15",
+      "transaction_type": "M",
+      "shares_after_transaction": "100000"
+    },
+    {
+      "id": 251,
+      "issuer_name": "COPART INC",
+      "reporting_owner": "TRYFOROS THOMAS N",
+      "reporting_owner_cik": "0000897542",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-12-04",
+      "transaction_shares": "100000",
+      "transaction_price": "22.15",
+      "transaction_type": "M",
+      "shares_after_transaction": "100000"
+    },
+    {
+      "id": 252,
+      "issuer_name": "COPART INC",
+      "reporting_owner": "Englander Daniel J",
+      "reporting_owner_cik": "0001289438",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-12-04",
+      "transaction_shares": "100000",
+      "transaction_price": "22.15",
+      "transaction_type": "M",
+      "shares_after_transaction": "100000"
     }
   ]
 }

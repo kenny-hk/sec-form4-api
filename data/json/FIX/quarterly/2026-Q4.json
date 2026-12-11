@@ -2,11 +2,23 @@
   "ticker": "FIX",
   "year": 2026,
   "quarter": 4,
-  "last_updated": "2026-12-09T23:18:09.105316",
-  "count": 5,
+  "last_updated": "2026-12-11T01:16:41.125693",
+  "count": 4,
   "transactions": [
     {
-      "id": 671,
+      "id": 401,
+      "issuer_name": "COMFORT SYSTEMS USA INC",
+      "reporting_owner": "SANDBROOK WILLIAM J",
+      "reporting_owner_cik": "0001527678",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-12-09",
+      "transaction_shares": "1500",
+      "transaction_price": "1144.0129",
+      "transaction_type": "S",
+      "shares_after_transaction": "5271"
+    },
+    {
+      "id": 400,
       "issuer_name": "COMFORT SYSTEMS USA INC",
       "reporting_owner": "MYERS FRANKLIN",
       "reporting_owner_cik": "0001207002",
@@ -18,7 +30,7 @@
       "shares_after_transaction": "58415"
     },
     {
-      "id": 667,
+      "id": 398,
       "issuer_name": "COMFORT SYSTEMS USA INC",
       "reporting_owner": "Lane Brian E.",
       "reporting_owner_cik": "0001448240",
@@ -30,7 +42,7 @@
       "shares_after_transaction": "140065"
     },
     {
-      "id": 669,
+      "id": 399,
       "issuer_name": "COMFORT SYSTEMS USA INC",
       "reporting_owner": "SANDBROOK WILLIAM J",
       "reporting_owner_cik": "0001527678",
@@ -40,30 +52,6 @@
       "transaction_price": "1185.8775",
       "transaction_type": "S",
       "shares_after_transaction": "6771"
-    },
-    {
-      "id": 668,
-      "issuer_name": "COMFORT SYSTEMS USA INC",
-      "reporting_owner": "Sasser Craig",
-      "reporting_owner_cik": "0002141345",
-      "reporting_owner_position": "Chief Operating Officer",
-      "transaction_date": "2026-12-01",
-      "transaction_shares": "190",
-      "transaction_price": "1166.2771",
-      "transaction_type": "S",
-      "shares_after_transaction": "456"
-    },
-    {
-      "id": 670,
-      "issuer_name": "COMFORT SYSTEMS USA INC",
-      "reporting_owner": "GEORGE WILLIAM III",
-      "reporting_owner_cik": "0001205073",
-      "reporting_owner_position": "CHIEF FINANCIAL OFFICER",
-      "transaction_date": "2026-12-01",
-      "transaction_shares": "3279",
-      "transaction_price": "1196.71",
-      "transaction_type": "F",
-      "shares_after_transaction": "26971"
     }
   ]
 }
