@@ -1,11 +1,23 @@
 {
   "ticker": "BALL",
-  "last_updated": "2026-12-11T01:16:41.125693",
+  "last_updated": "2026-12-12T01:19:51.306203",
   "retention_years": 3,
-  "count": 2,
+  "count": 3,
   "transactions": [
     {
-      "id": 363,
+      "id": 357,
+      "issuer_name": "BALL Corp",
+      "reporting_owner": "Vail Scott Arthur",
+      "reporting_owner_cik": "0002083154",
+      "reporting_owner_position": "SVP & CSCO",
+      "transaction_date": "2026-12-11",
+      "transaction_shares": "6875",
+      "transaction_price": null,
+      "transaction_type": "M",
+      "shares_after_transaction": "6875"
+    },
+    {
+      "id": 358,
       "issuer_name": "BALL Corp",
       "reporting_owner": "Carey Nate C",
       "reporting_owner_cik": "0001724475",
@@ -17,7 +29,7 @@
       "shares_after_transaction": "10434"
     },
     {
-      "id": 364,
+      "id": 359,
       "issuer_name": "BALL Corp",
       "reporting_owner": "Causey Carey",
       "reporting_owner_cik": "0002009451",

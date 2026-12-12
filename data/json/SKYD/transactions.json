@@ -1,11 +1,23 @@
 {
   "ticker": "SKYD",
-  "last_updated": "2026-12-11T01:16:41.125693",
+  "last_updated": "2026-12-12T01:19:51.306203",
   "retention_years": 3,
   "count": 3,
   "transactions": [
     {
-      "id": 140,
+      "id": 128,
+      "issuer_name": "Skydance Corp",
+      "reporting_owner": "Cardinale Gerald J.",
+      "reporting_owner_cik": "0001447258",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-12-09",
+      "transaction_shares": "1702189",
+      "transaction_price": "6.4623",
+      "transaction_type": "P",
+      "shares_after_transaction": "3212532"
+    },
+    {
+      "id": 130,
       "issuer_name": "Skydance Corp",
       "reporting_owner": "Cardinale Gerald J.",
       "reporting_owner_cik": "0001447258",
@@ -17,7 +29,7 @@
       "shares_after_transaction": "1510343"
     },
     {
-      "id": 138,
+      "id": 129,
       "issuer_name": "Skydance Corp",
       "reporting_owner": "Cardinale Gerald J.",
       "reporting_owner_cik": "0001447258",
@@ -27,18 +39,6 @@
       "transaction_price": "6.3781",
       "transaction_type": "P",
       "shares_after_transaction": "397900"
-    },
-    {
-      "id": 139,
-      "issuer_name": "Skydance Corp",
-      "reporting_owner": "Gill Charest Katherine",
-      "reporting_owner_cik": "0001502602",
-      "reporting_owner_position": "EVP, Controller & CAO",
-      "transaction_date": "2026-12-02",
-      "transaction_shares": "9905.0000",
-      "transaction_price": "0",
-      "transaction_type": "M",
-      "shares_after_transaction": "87414.0000"
     }
   ]
 }
