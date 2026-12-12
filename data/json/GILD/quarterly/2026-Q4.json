@@ -2,11 +2,23 @@
   "ticker": "GILD",
   "year": 2026,
   "quarter": 4,
-  "last_updated": "2026-12-12T01:19:51.306203",
-  "count": 4,
+  "last_updated": "2026-12-12T23:49:59.035879",
+  "count": 5,
   "transactions": [
     {
-      "id": 444,
+      "id": 442,
+      "issuer_name": "GILEAD SCIENCES, INC.",
+      "reporting_owner": "Cain Wettan Keeley M",
+      "reporting_owner_cik": "0002110603",
+      "reporting_owner_position": "EVP Gen Counsel,  Legal & Comp",
+      "transaction_date": "2026-12-10",
+      "transaction_shares": "588",
+      "transaction_price": null,
+      "transaction_type": "M",
+      "shares_after_transaction": "5948"
+    },
+    {
+      "id": 443,
       "issuer_name": "GILEAD SCIENCES, INC.",
       "reporting_owner": "Dickinson Andrew D",
       "reporting_owner_cik": "0001310204",
@@ -18,7 +30,7 @@
       "shares_after_transaction": "160892"
     },
     {
-      "id": 445,
+      "id": 444,
       "issuer_name": "GILEAD SCIENCES, INC.",
       "reporting_owner": "O'Day Daniel Patrick",
       "reporting_owner_cik": "0001638643",
@@ -28,6 +40,18 @@
       "transaction_price": null,
       "transaction_type": "M",
       "shares_after_transaction": "545462"
+    },
+    {
+      "id": 445,
+      "issuer_name": "GILEAD SCIENCES, INC.",
+      "reporting_owner": "Mercier Johanna",
+      "reporting_owner_cik": "0001782135",
+      "reporting_owner_position": "Chief Comm & Corp Aff Officer",
+      "transaction_date": "2026-12-10",
+      "transaction_shares": "2796",
+      "transaction_price": null,
+      "transaction_type": "M",
+      "shares_after_transaction": "113480"
     },
     {
       "id": 446,
@@ -40,18 +64,6 @@
       "transaction_price": null,
       "transaction_type": "M",
       "shares_after_transaction": "20055"
-    },
-    {
-      "id": 447,
-      "issuer_name": "GILEAD SCIENCES, INC.",
-      "reporting_owner": "Mercier Johanna",
-      "reporting_owner_cik": "0001782135",
-      "reporting_owner_position": "Chief Comm & Corp Aff Officer",
-      "transaction_date": "2026-12-10",
-      "transaction_shares": "2796",
-      "transaction_price": null,
-      "transaction_type": "M",
-      "shares_after_transaction": "113480"
     }
   ]
 }

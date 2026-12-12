@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T01:19:51.851382",
+  "last_updated": "2026-12-12T23:49:59.634255",
   "large_transactions": [
     {
       "ticker": "LFTO",
@@ -499,7 +499,7 @@
     {
       "ticker": "CPRT",
       "company": "COPART INC",
-      "insider": "COHAN STEVEN D",
+      "insider": "Englander Daniel J",
       "position": null,
       "date": "2026-12-04",
       "shares": "100000",
@@ -532,7 +532,7 @@
     {
       "ticker": "CPRT",
       "company": "COPART INC",
-      "insider": "Englander Daniel J",
+      "insider": "COHAN STEVEN D",
       "position": null,
       "date": "2026-12-04",
       "shares": "100000",
@@ -1104,15 +1104,15 @@
   ],
   "recent_transactions": [
     {
-      "ticker": "IBM",
-      "company": "INTERNATIONAL BUSINESS MACHINES CORP",
-      "insider": "Fehring Nicolas A.",
-      "position": "VP, Controller",
+      "ticker": "BALL",
+      "company": "BALL Corp",
+      "insider": "Vail Scott Arthur",
+      "position": "SVP & CSCO",
       "date": "2026-12-11",
-      "shares": "440.00",
-      "price": "0.00",
-      "type": "G",
-      "value": 0.0
+      "shares": "6875",
+      "price": null,
+      "type": "M",
+      "value": NaN
     },
     {
       "ticker": "RKT",
@@ -1126,17 +1126,6 @@
       "value": 0.0
     },
     {
-      "ticker": "BALL",
-      "company": "BALL Corp",
-      "insider": "Vail Scott Arthur",
-      "position": "SVP & CSCO",
-      "date": "2026-12-11",
-      "shares": "6875",
-      "price": null,
-      "type": "M",
-      "value": NaN
-    },
-    {
       "ticker": "AIG",
       "company": "AMERICAN INTERNATIONAL GROUP, INC.",
       "insider": "Navagamuwa Roshan",
@@ -1148,26 +1137,37 @@
       "value": 0.0
     },
     {
-      "ticker": "FERG",
-      "company": "Ferguson Enterprises Inc. /DE/",
-      "insider": "Halligan Catherine Ann",
+      "ticker": "EW",
+      "company": "Edwards Lifesciences Corp",
+      "insider": "LORANGER STEVEN R",
       "position": null,
-      "date": "2026-12-10",
-      "shares": "938",
-      "price": "248.04",
-      "type": "S",
-      "value": 232661.52
+      "date": "2026-12-11",
+      "shares": "4134.0000",
+      "price": "72.6133",
+      "type": "M",
+      "value": 300183.3822
     },
     {
-      "ticker": "GILD",
-      "company": "GILEAD SCIENCES, INC.",
-      "insider": "Mercier Johanna",
-      "position": "Chief Comm & Corp Aff Officer",
+      "ticker": "IBM",
+      "company": "INTERNATIONAL BUSINESS MACHINES CORP",
+      "insider": "Fehring Nicolas A.",
+      "position": "VP, Controller",
+      "date": "2026-12-11",
+      "shares": "440.00",
+      "price": "0.00",
+      "type": "G",
+      "value": 0.0
+    },
+    {
+      "ticker": "PTC",
+      "company": "PTC INC.",
+      "insider": "CHRISTENSON ALICE",
+      "position": "Chief Accounting Officer",
       "date": "2026-12-10",
-      "shares": "2796",
-      "price": null,
-      "type": "M",
-      "value": NaN
+      "shares": "393",
+      "price": "196.32",
+      "type": "S",
+      "value": 77153.76
     },
     {
       "ticker": "GILD",
@@ -1176,6 +1176,17 @@
       "position": "Chief Medical Officer",
       "date": "2026-12-10",
       "shares": "533",
+      "price": null,
+      "type": "M",
+      "value": NaN
+    },
+    {
+      "ticker": "GILD",
+      "company": "GILEAD SCIENCES, INC.",
+      "insider": "Mercier Johanna",
+      "position": "Chief Comm & Corp Aff Officer",
+      "date": "2026-12-10",
+      "shares": "2796",
       "price": null,
       "type": "M",
       "value": NaN
@@ -1203,15 +1214,48 @@
       "value": NaN
     },
     {
-      "ticker": "LYV",
-      "company": "Live Nation Entertainment, Inc.",
-      "insider": "HINSON JEFFREY T.",
-      "position": null,
+      "ticker": "GILD",
+      "company": "GILEAD SCIENCES, INC.",
+      "insider": "Cain Wettan Keeley M",
+      "position": "EVP Gen Counsel,  Legal & Comp",
       "date": "2026-12-10",
-      "shares": "1000",
-      "price": "193.48",
+      "shares": "588",
+      "price": null,
+      "type": "M",
+      "value": NaN
+    },
+    {
+      "ticker": "NDAQ",
+      "company": "NASDAQ, INC.",
+      "insider": "SKULE JEREMY",
+      "position": "EVP, CSO",
+      "date": "2026-12-10",
+      "shares": "2250",
+      "price": "115.06",
       "type": "S",
-      "value": 193480.0
+      "value": 258885.0
+    },
+    {
+      "ticker": "MDLZ",
+      "company": "Mondelez International, Inc.",
+      "insider": "Valle Gustavo Carlos",
+      "position": "EVP and President, NA",
+      "date": "2026-12-10",
+      "shares": "15000",
+      "price": "65.99",
+      "type": "S",
+      "value": 989849.9999999999
+    },
+    {
+      "ticker": "WAB",
+      "company": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+      "insider": "Schweitzer Pascal",
+      "position": "President Transit",
+      "date": "2026-12-10",
+      "shares": "1334",
+      "price": "286.625",
+      "type": "S",
+      "value": 382357.75
     },
     {
       "ticker": "CMS",
@@ -1225,15 +1269,37 @@
       "value": 196000.0
     },
     {
-      "ticker": "PTC",
-      "company": "PTC INC.",
-      "insider": "CHRISTENSON ALICE",
-      "position": "Chief Accounting Officer",
+      "ticker": "OKE",
+      "company": "ONEOK INC /NEW/",
+      "insider": "DERKSEN BRIAN L",
+      "position": null,
       "date": "2026-12-10",
-      "shares": "393",
-      "price": "196.32",
-      "type": "S",
-      "value": 77153.76
+      "shares": "450",
+      "price": "0",
+      "type": "G",
+      "value": 0.0
+    },
+    {
+      "ticker": "ACGL",
+      "company": "ARCH CAPITAL GROUP LTD.",
+      "insider": "PETRILLO LOUIS T",
+      "position": "Officer of Subsidiary",
+      "date": "2026-12-10",
+      "shares": "17160",
+      "price": "27.0867",
+      "type": "M",
+      "value": 464807.772
+    },
+    {
+      "ticker": "UNP",
+      "company": "UNION PACIFIC CORP",
+      "insider": "Conlin Christina B",
+      "position": "EVP CHIEF LEGAL OFFICER & CORP",
+      "date": "2026-12-10",
+      "shares": "2.232",
+      "price": "284.58",
+      "type": "A",
+      "value": 635.18256
     },
     {
       "ticker": "UNP",
@@ -1258,70 +1324,15 @@
       "value": 743.89212
     },
     {
-      "ticker": "UNP",
-      "company": "UNION PACIFIC CORP",
-      "insider": "Conlin Christina B",
-      "position": "EVP CHIEF LEGAL OFFICER & CORP",
-      "date": "2026-12-10",
-      "shares": "2.232",
-      "price": "284.58",
-      "type": "A",
-      "value": 635.18256
-    },
-    {
-      "ticker": "NDAQ",
-      "company": "NASDAQ, INC.",
-      "insider": "SKULE JEREMY",
-      "position": "EVP, CSO",
-      "date": "2026-12-10",
-      "shares": "2250",
-      "price": "115.06",
-      "type": "S",
-      "value": 258885.0
-    },
-    {
-      "ticker": "MSFT",
-      "company": "MICROSOFT CORP",
-      "insider": "Hood Amy",
-      "position": "EVP, Chief Financial Officer",
-      "date": "2026-12-10",
-      "shares": "22117",
-      "price": "0",
-      "type": "G",
-      "value": 0.0
-    },
-    {
-      "ticker": "ACGL",
-      "company": "ARCH CAPITAL GROUP LTD.",
-      "insider": "PETRILLO LOUIS T",
-      "position": "Officer of Subsidiary",
-      "date": "2026-12-10",
-      "shares": "17160",
-      "price": "27.0867",
-      "type": "M",
-      "value": 464807.772
-    },
-    {
-      "ticker": "VRSK",
-      "company": "Verisk Analytics, Inc.",
-      "insider": "Grover David J.",
-      "position": "Chief Accounting Officer",
-      "date": "2026-12-10",
-      "shares": "5647",
-      "price": "81.14",
-      "type": "M",
-      "value": 458197.58
-    },
-    {
-      "ticker": "VYLR",
-      "company": "Vylor Inc.",
-      "insider": "Kalathur Rajesh",
+      "ticker": "LYV",
+      "company": "Live Nation Entertainment, Inc.",
+      "insider": "HINSON JEFFREY T.",
       "position": null,
       "date": "2026-12-10",
-      "shares": "7242.0000",
-      "price": "69.3652",
-      "type": "P",
-      "value": 502342.7784
+      "shares": "1000",
+      "price": "193.48",
+      "type": "S",
+      "value": 193480.0
     },
     {
       "ticker": "CVNA",
@@ -1335,6 +1346,17 @@
       "value": 221099.99999999997
     },
     {
+      "ticker": "MSFT",
+      "company": "MICROSOFT CORP",
+      "insider": "Hood Amy",
+      "position": "EVP, Chief Financial Officer",
+      "date": "2026-12-10",
+      "shares": "22117",
+      "price": "0",
+      "type": "G",
+      "value": 0.0
+    },
+    {
       "ticker": "CRWD",
       "company": "CrowdStrike Holdings, Inc.",
       "insider": "Kurtz George",
@@ -1346,92 +1368,268 @@
       "value": 197036.41999999998
     },
     {
-      "ticker": "MDLZ",
-      "company": "Mondelez International, Inc.",
-      "insider": "Valle Gustavo Carlos",
-      "position": "EVP and President, NA",
-      "date": "2026-12-10",
-      "shares": "15000",
-      "price": "65.99",
-      "type": "S",
-      "value": 989849.9999999999
-    },
-    {
-      "ticker": "OKE",
-      "company": "ONEOK INC /NEW/",
-      "insider": "DERKSEN BRIAN L",
+      "ticker": "VYLR",
+      "company": "Vylor Inc.",
+      "insider": "Kalathur Rajesh",
       "position": null,
       "date": "2026-12-10",
-      "shares": "450",
+      "shares": "7242.0000",
+      "price": "69.3652",
+      "type": "P",
+      "value": 502342.7784
+    },
+    {
+      "ticker": "VRSK",
+      "company": "Verisk Analytics, Inc.",
+      "insider": "Grover David J.",
+      "position": "Chief Accounting Officer",
+      "date": "2026-12-10",
+      "shares": "5647",
+      "price": "81.14",
+      "type": "M",
+      "value": 458197.58
+    },
+    {
+      "ticker": "FERG",
+      "company": "Ferguson Enterprises Inc. /DE/",
+      "insider": "Halligan Catherine Ann",
+      "position": null,
+      "date": "2026-12-10",
+      "shares": "938",
+      "price": "248.04",
+      "type": "S",
+      "value": 232661.52
+    },
+    {
+      "ticker": "BRO",
+      "company": "BROWN & BROWN, INC.",
+      "insider": "Boyd Stephen M",
+      "position": "EVP/Pres Spec Dist Segment",
+      "date": "2026-12-09",
+      "shares": "1250",
+      "price": "0.00",
+      "type": "G",
+      "value": 0.0
+    },
+    {
+      "ticker": "BRO",
+      "company": "BROWN & BROWN, INC.",
+      "insider": "BROWN HYATT J",
+      "position": "Chairman",
+      "date": "2026-12-09",
+      "shares": "1458",
+      "price": "0.00",
+      "type": "G",
+      "value": 0.0
+    },
+    {
+      "ticker": "BRO",
+      "company": "BROWN & BROWN, INC.",
+      "insider": "BROWN J POWELL",
+      "position": "President and CEO",
+      "date": "2026-12-09",
+      "shares": "486",
+      "price": "0.00",
+      "type": "G",
+      "value": 0.0
+    },
+    {
+      "ticker": "CHD",
+      "company": "CHURCH & DWIGHT CO INC /DE/",
+      "insider": "Ruiz Rabago Carlos",
+      "position": "EVP Chief Supply Chain Officer",
+      "date": "2026-12-09",
+      "shares": "1208",
+      "price": "112.03",
+      "type": "F",
+      "value": 135332.24
+    },
+    {
+      "ticker": "TT",
+      "company": "Trane Technologies plc",
+      "insider": "SURMA JOHN P",
+      "position": null,
+      "date": "2026-12-09",
+      "shares": "1250",
       "price": "0",
       "type": "G",
       "value": 0.0
     },
     {
-      "ticker": "WAB",
-      "company": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
-      "insider": "Schweitzer Pascal",
-      "position": "President Transit",
-      "date": "2026-12-10",
-      "shares": "1334",
-      "price": "286.625",
+      "ticker": "SO",
+      "company": "SOUTHERN CO",
+      "insider": "Anderson Bryan D",
+      "position": "EVP",
+      "date": "2026-12-09",
+      "shares": "10639",
+      "price": "95.16",
       "type": "S",
-      "value": 382357.75
+      "value": 1012407.24
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA CORP",
-      "insider": "Parker Nicholas P.",
-      "position": "Chief Commercial Officer",
+      "ticker": "VEEV",
+      "company": "VEEVA SYSTEMS INC",
+      "insider": "Ritter Gordon",
+      "position": null,
       "date": "2026-12-09",
-      "shares": "7954",
-      "price": "129.86",
-      "type": "F",
-      "value": 1032906.4400000001
+      "shares": "1677",
+      "price": "0",
+      "type": "J",
+      "value": 0.0
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA CORP",
-      "insider": "Kress Colette",
-      "position": "EVP & Chief Financial Officer",
+      "ticker": "DHI",
+      "company": "HORTON D R INC /DE/",
+      "insider": "Romanowski Paul J",
+      "position": "President and CEO",
       "date": "2026-12-09",
-      "shares": "40740",
-      "price": "129.86",
-      "type": "F",
-      "value": 5290496.4
+      "shares": "7000",
+      "price": "0",
+      "type": "G",
+      "value": 0.0
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA CORP",
-      "insider": "Shoquist Debora",
-      "position": "EVP, Operations",
+      "ticker": "REGN",
+      "company": "REGENERON PHARMACEUTICALS, INC.",
+      "insider": "Fenimore Christopher R.",
+      "position": "EVP Finance CFO",
       "date": "2026-12-09",
-      "shares": "35012",
-      "price": "129.86",
-      "type": "F",
-      "value": 4546658.32
+      "shares": "2085",
+      "price": "0.0",
+      "type": "A",
+      "value": 0.0
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA CORP",
-      "insider": "Teter Timothy S.",
-      "position": "EVP, General Counsel and Sec",
+      "ticker": "REGN",
+      "company": "REGENERON PHARMACEUTICALS, INC.",
+      "insider": "MURPHY ANDREW J",
+      "position": "Co-Chief Scientific Officer",
       "date": "2026-12-09",
-      "shares": "35742",
-      "price": "129.86",
-      "type": "F",
-      "value": 4641456.12
+      "shares": "2559",
+      "price": "0.0",
+      "type": "A",
+      "value": 0.0
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA CORP",
-      "insider": "GAWEL SCOTT",
-      "position": "Principal Accounting Officer",
+      "ticker": "REGN",
+      "company": "REGENERON PHARMACEUTICALS, INC.",
+      "insider": "Pitofsky Jason",
+      "position": "SVP Controller",
       "date": "2026-12-09",
-      "shares": "2933",
-      "price": "129.86",
-      "type": "F",
-      "value": 380879.38000000006
+      "shares": "1137",
+      "price": "0.0",
+      "type": "A",
+      "value": 0.0
+    },
+    {
+      "ticker": "REGN",
+      "company": "REGENERON PHARMACEUTICALS, INC.",
+      "insider": "LAROSA JOSEPH J",
+      "position": "EVP General Counsel and Secret",
+      "date": "2026-12-09",
+      "shares": "1706",
+      "price": "0.0",
+      "type": "A",
+      "value": 0.0
+    },
+    {
+      "ticker": "REGN",
+      "company": "REGENERON PHARMACEUTICALS, INC.",
+      "insider": "Van Plew Daniel P",
+      "position": "EVP & General Mgr, Industrial",
+      "date": "2026-12-09",
+      "shares": "2559",
+      "price": "0.0",
+      "type": "A",
+      "value": 0.0
+    },
+    {
+      "ticker": "DE",
+      "company": "DEERE & CO",
+      "insider": "Rose Justin Ryan",
+      "position": "Pres Ag & Turf, Sml Ag & Turf",
+      "date": "2026-12-09",
+      "shares": "1559",
+      "price": "0.00",
+      "type": "A",
+      "value": 0.0
+    },
+    {
+      "ticker": "DE",
+      "company": "DEERE & CO",
+      "insider": "CAMPBELL RYAN D",
+      "position": "Pres WWC&F and Pwr Systems",
+      "date": "2026-12-09",
+      "shares": "1626",
+      "price": "0.00",
+      "type": "A",
+      "value": 0.0
+    },
+    {
+      "ticker": "DE",
+      "company": "DEERE & CO",
+      "insider": "Pryor Felecia J.",
+      "position": "Sr VP & Chief People Officer",
+      "date": "2026-12-09",
+      "shares": "1491",
+      "price": "0.00",
+      "type": "A",
+      "value": 0.0
+    },
+    {
+      "ticker": "DE",
+      "company": "DEERE & CO",
+      "insider": "Norwood Terry Brent",
+      "position": "Sr VP & CFO",
+      "date": "2026-12-09",
+      "shares": "1559",
+      "price": "0.00",
+      "type": "A",
+      "value": 0.0
+    },
+    {
+      "ticker": "DE",
+      "company": "DEERE & CO",
+      "insider": "Reed Cory J",
+      "position": "Pres, Life Sol Cust Sup & S.M.",
+      "date": "2026-12-09",
+      "shares": "1423",
+      "price": "0.00",
+      "type": "A",
+      "value": 0.0
+    },
+    {
+      "ticker": "DE",
+      "company": "DEERE & CO",
+      "insider": "May John C II",
+      "position": "Chairman & CEO",
+      "date": "2026-12-09",
+      "shares": "7908",
+      "price": "0.00",
+      "type": "A",
+      "value": 0.0
+    },
+    {
+      "ticker": "DE",
+      "company": "DEERE & CO",
+      "insider": "KOVAR DEANNA M",
+      "position": "Pres Ag & Turf, Prod & Prec Ag",
+      "date": "2026-12-09",
+      "shares": "1626",
+      "price": "0.00",
+      "type": "A",
+      "value": 0.0
+    },
+    {
+      "ticker": "DE",
+      "company": "DEERE & CO",
+      "insider": "Hindman Jahmy J",
+      "position": "Sr VP & Chief Technology Offcr",
+      "date": "2026-12-09",
+      "shares": "1491",
+      "price": "0.00",
+      "type": "A",
+      "value": 0.0
     },
     {
       "ticker": "VMRK",
@@ -1445,213 +1643,15 @@
       "value": 3038000.0
     },
     {
-      "ticker": "HPE",
-      "company": "Hewlett Packard Enterprise Co",
-      "insider": "RUSSO FIDELMA",
-      "position": "EVP, Pres,GM, Hybrid Cloud CTO",
-      "date": "2026-12-09",
-      "shares": "40308",
-      "price": "46.08",
-      "type": "S",
-      "value": 1857392.64
-    },
-    {
-      "ticker": "HPE",
-      "company": "Hewlett Packard Enterprise Co",
-      "insider": "Karros Kirt P",
-      "position": "SVP, Treasurer, Corp Dev",
-      "date": "2026-12-09",
-      "shares": "8376",
-      "price": "46.08",
-      "type": "S",
-      "value": 385966.07999999996
-    },
-    {
-      "ticker": "HPE",
-      "company": "Hewlett Packard Enterprise Co",
-      "insider": "Cox Jeremy",
-      "position": "SVP, Controller & CTO",
-      "date": "2026-12-09",
-      "shares": "50402",
-      "price": "46.08",
-      "type": "S",
-      "value": 2322524.1599999997
-    },
-    {
-      "ticker": "HPE",
-      "company": "Hewlett Packard Enterprise Co",
-      "insider": "SCHULTZ JOHN F",
-      "position": "EVP, COLO",
-      "date": "2026-12-09",
-      "shares": "58008",
-      "price": "47.15",
-      "type": "M",
-      "value": 2735077.1999999997
-    },
-    {
-      "ticker": "HPE",
-      "company": "Hewlett Packard Enterprise Co",
-      "insider": "Neri Antonio F",
-      "position": "President and CEO",
-      "date": "2026-12-09",
-      "shares": "136683",
-      "price": "47.15",
-      "type": "M",
-      "value": 6444603.45
-    },
-    {
-      "ticker": "HPE",
-      "company": "Hewlett Packard Enterprise Co",
-      "insider": "MYERS MARIE",
-      "position": "EVP & CFO",
-      "date": "2026-12-09",
-      "shares": "66782",
-      "price": "47.15",
-      "type": "M",
-      "value": 3148771.3
-    },
-    {
-      "ticker": "HPE",
-      "company": "Hewlett Packard Enterprise Co",
-      "insider": "Dillow Stacy L",
-      "position": "EVP, Chief People Officer",
-      "date": "2026-12-09",
-      "shares": "71828",
-      "price": "47.15",
-      "type": "A",
-      "value": 3386690.1999999997
-    },
-    {
-      "ticker": "HPE",
-      "company": "Hewlett Packard Enterprise Co",
-      "insider": "MacDonald Neil B",
-      "position": "EVP, Pres, GM, Server",
-      "date": "2026-12-09",
-      "shares": "27874",
-      "price": "46.08",
-      "type": "S",
-      "value": 1284433.92
-    },
-    {
-      "ticker": "HPE",
-      "company": "Hewlett Packard Enterprise Co",
-      "insider": "Culloty Maeve C",
-      "position": "EVP, Pres & CEO Financial Serv",
-      "date": "2026-12-09",
-      "shares": "3695",
-      "price": "46.08",
-      "type": "S",
-      "value": 170265.6
-    },
-    {
-      "ticker": "PM",
-      "company": "Philip Morris International Inc.",
-      "insider": "Dobrowolski Reginaldo",
-      "position": "Group Controller",
-      "date": "2026-12-09",
-      "shares": "380",
-      "price": "187.47",
-      "type": "A",
-      "value": 71238.6
-    },
-    {
-      "ticker": "TROW",
-      "company": "PRICE T ROWE GROUP INC",
-      "insider": "Page Sebastien",
-      "position": "Vice President",
-      "date": "2026-12-09",
-      "shares": "17143.00",
-      "price": "0.00",
-      "type": "A",
-      "value": 0.0
-    },
-    {
-      "ticker": "TROW",
-      "company": "PRICE T ROWE GROUP INC",
-      "insider": "Dardis Jennifer B",
+      "ticker": "ADI",
+      "company": "ANALOG DEVICES INC",
+      "insider": "STATA RAY",
       "position": null,
       "date": "2026-12-09",
-      "shares": "8824.00",
-      "price": "0.00",
-      "type": "A",
-      "value": 0.0
-    },
-    {
-      "ticker": "TROW",
-      "company": "PRICE T ROWE GROUP INC",
-      "insider": "Husain Arif",
-      "position": null,
-      "date": "2026-12-09",
-      "shares": "17430.00",
-      "price": "0.00",
-      "type": "A",
-      "value": 0.0
-    },
-    {
-      "ticker": "TROW",
-      "company": "PRICE T ROWE GROUP INC",
-      "insider": "Jackson Stephon A.",
-      "position": "Vice President",
-      "date": "2026-12-09",
-      "shares": "8627.00",
-      "price": "0.00",
-      "type": "A",
-      "value": 0.0
-    },
-    {
-      "ticker": "TROW",
-      "company": "PRICE T ROWE GROUP INC",
-      "insider": "Hiebler Jessica M",
-      "position": "Principal Accounting Officer",
-      "date": "2026-12-09",
-      "shares": "900.00",
-      "price": "0.00",
-      "type": "A",
-      "value": 0.0
-    },
-    {
-      "ticker": "TROW",
-      "company": "PRICE T ROWE GROUP INC",
-      "insider": "Veiel Eric L",
-      "position": "President",
-      "date": "2026-12-09",
-      "shares": "25240.00",
-      "price": "0.00",
-      "type": "A",
-      "value": 0.0
-    },
-    {
-      "ticker": "TROW",
-      "company": "PRICE T ROWE GROUP INC",
-      "insider": "Oestreicher David",
-      "position": "Corp Secretary and VP",
-      "date": "2026-12-09",
-      "shares": "14543.00",
-      "price": "0.00",
-      "type": "A",
-      "value": 0.0
-    },
-    {
-      "ticker": "TROW",
-      "company": "PRICE T ROWE GROUP INC",
-      "insider": "Robert W. Sharps",
-      "position": "Chair of the Board, CEO",
-      "date": "2026-12-09",
-      "shares": "44736.00",
-      "price": "0.00",
-      "type": "A",
-      "value": 0.0
-    },
-    {
-      "ticker": "TROW",
-      "company": "PRICE T ROWE GROUP INC",
-      "insider": "Nelson Joshua B",
-      "position": "Vice President",
-      "date": "2026-12-09",
-      "shares": "14592.00",
-      "price": "0.00",
-      "type": "A",
-      "value": 0.0
+      "shares": "48",
+      "price": "333.3033",
+      "type": "S",
+      "value": 15998.558399999998
     }
   ]
 }

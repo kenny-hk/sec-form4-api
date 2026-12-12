@@ -1,23 +1,11 @@
 {
   "ticker": "MRNA",
-  "last_updated": "2026-12-12T01:19:51.306203",
+  "last_updated": "2026-12-12T23:49:59.035879",
   "retention_years": 3,
   "count": 2,
   "transactions": [
     {
-      "id": 213,
-      "issuer_name": "Moderna, Inc.",
-      "reporting_owner": "Mock James M",
-      "reporting_owner_cik": "0001736359",
-      "reporting_owner_position": "Chief Financial Officer",
-      "transaction_date": "2026-12-07",
-      "transaction_shares": "11798",
-      "transaction_price": null,
-      "transaction_type": "M",
-      "shares_after_transaction": "73769"
-    },
-    {
-      "id": 214,
+      "id": 404,
       "issuer_name": "Moderna, Inc.",
       "reporting_owner": "Klinger Shannon Thyme",
       "reporting_owner_cik": "0001866132",
@@ -27,6 +15,18 @@
       "transaction_price": null,
       "transaction_type": "M",
       "shares_after_transaction": "94824"
+    },
+    {
+      "id": 405,
+      "issuer_name": "Moderna, Inc.",
+      "reporting_owner": "Mock James M",
+      "reporting_owner_cik": "0001736359",
+      "reporting_owner_position": "Chief Financial Officer",
+      "transaction_date": "2026-12-07",
+      "transaction_shares": "11798",
+      "transaction_price": null,
+      "transaction_type": "M",
+      "shares_after_transaction": "73769"
     }
   ]
 }
