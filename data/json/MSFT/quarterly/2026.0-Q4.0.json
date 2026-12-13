@@ -2,11 +2,11 @@
   "ticker": "MSFT",
   "year": 2026,
   "quarter": 4,
-  "last_updated": "2026-12-12T23:49:59.035879",
+  "last_updated": "2026-12-13T23:37:09.302094",
   "count": 4,
   "transactions": [
     {
-      "id": 122,
+      "id": 236,
       "issuer_name": "MICROSOFT CORP",
       "reporting_owner": "Hood Amy",
       "reporting_owner_cik": "0001576843",
@@ -18,7 +18,19 @@
       "shares_after_transaction": "525974.427"
     },
     {
-      "id": 112,
+      "id": 241,
+      "issuer_name": "MICROSOFT CORP",
+      "reporting_owner": "SCHARF CHARLES W",
+      "reporting_owner_cik": "0001195358",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-12-07",
+      "transaction_shares": "137",
+      "transaction_price": "0",
+      "transaction_type": "A",
+      "shares_after_transaction": "45303"
+    },
+    {
+      "id": 247,
       "issuer_name": "MICROSOFT CORP",
       "reporting_owner": "List Teri",
       "reporting_owner_cik": "0001529370",
@@ -30,7 +42,7 @@
       "shares_after_transaction": "137"
     },
     {
-      "id": 119,
+      "id": 252,
       "issuer_name": "MICROSOFT CORP",
       "reporting_owner": "STANTON JOHN W",
       "reporting_owner_cik": "0000904858",
@@ -40,18 +52,6 @@
       "transaction_price": "0",
       "transaction_type": "A",
       "shares_after_transaction": "84316"
-    },
-    {
-      "id": 125,
-      "issuer_name": "MICROSOFT CORP",
-      "reporting_owner": "SCHARF CHARLES W",
-      "reporting_owner_cik": "0001195358",
-      "reporting_owner_position": null,
-      "transaction_date": "2026-12-07",
-      "transaction_shares": "137",
-      "transaction_price": "0",
-      "transaction_type": "A",
-      "shares_after_transaction": "45303"
     }
   ]
 }

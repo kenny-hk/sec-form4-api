@@ -1,23 +1,11 @@
 {
   "ticker": "DASH",
-  "last_updated": "2026-12-12T23:49:59.035879",
+  "last_updated": "2026-12-13T23:37:09.302094",
   "retention_years": 3,
   "count": 2,
   "transactions": [
     {
-      "id": 59,
-      "issuer_name": "DoorDash, Inc.",
-      "reporting_owner": "Fang Andy",
-      "reporting_owner_cik": "0001832390",
-      "reporting_owner_position": null,
-      "transaction_date": "2026-12-07",
-      "transaction_shares": "5000",
-      "transaction_price": "0.00",
-      "transaction_type": "J",
-      "shares_after_transaction": "17386"
-    },
-    {
-      "id": 60,
+      "id": 25,
       "issuer_name": "DoorDash, Inc.",
       "reporting_owner": "Lin Alfred",
       "reporting_owner_cik": "0001790330",
@@ -27,6 +15,18 @@
       "transaction_price": "0",
       "transaction_type": "J",
       "shares_after_transaction": "0"
+    },
+    {
+      "id": 26,
+      "issuer_name": "DoorDash, Inc.",
+      "reporting_owner": "Fang Andy",
+      "reporting_owner_cik": "0001832390",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-12-07",
+      "transaction_shares": "5000",
+      "transaction_price": "0.00",
+      "transaction_type": "J",
+      "shares_after_transaction": "17386"
     }
   ]
 }

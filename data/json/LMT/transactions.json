@@ -1,11 +1,23 @@
 {
   "ticker": "LMT",
-  "last_updated": "2026-12-12T23:49:59.035879",
+  "last_updated": "2026-12-13T23:37:09.302094",
   "retention_years": 3,
   "count": 5,
   "transactions": [
     {
-      "id": 466,
+      "id": 333,
+      "issuer_name": "LOCKHEED MARTIN CORP",
+      "reporting_owner": "TAICLET JAMES D JR",
+      "reporting_owner_cik": "0001218672",
+      "reporting_owner_position": "Chairman, President & CEO",
+      "transaction_date": "2026-12-04",
+      "transaction_shares": "158.0000",
+      "transaction_price": "0",
+      "transaction_type": "M",
+      "shares_after_transaction": "44177.1140"
+    },
+    {
+      "id": 334,
       "issuer_name": "LOCKHEED MARTIN CORP",
       "reporting_owner": "Cahill Timothy S",
       "reporting_owner_cik": "0001950531",
@@ -17,7 +29,7 @@
       "shares_after_transaction": "9645.1730"
     },
     {
-      "id": 467,
+      "id": 335,
       "issuer_name": "LOCKHEED MARTIN CORP",
       "reporting_owner": "St John Frank A",
       "reporting_owner_cik": "0001728300",
@@ -29,7 +41,7 @@
       "shares_after_transaction": "63.4680"
     },
     {
-      "id": 468,
+      "id": 336,
       "issuer_name": "LOCKHEED MARTIN CORP",
       "reporting_owner": "Sanchez Orlando Jr.",
       "reporting_owner_cik": "0002137942",
@@ -41,7 +53,7 @@
       "shares_after_transaction": "17.0000"
     },
     {
-      "id": 469,
+      "id": 337,
       "issuer_name": "LOCKHEED MARTIN CORP",
       "reporting_owner": "Hill Stephanie C.",
       "reporting_owner_cik": "0001696020",
@@ -51,18 +63,6 @@
       "transaction_price": "0",
       "transaction_type": "M",
       "shares_after_transaction": "9012.2560"
-    },
-    {
-      "id": 470,
-      "issuer_name": "LOCKHEED MARTIN CORP",
-      "reporting_owner": "TAICLET JAMES D JR",
-      "reporting_owner_cik": "0001218672",
-      "reporting_owner_position": "Chairman, President & CEO",
-      "transaction_date": "2026-12-04",
-      "transaction_shares": "158.0000",
-      "transaction_price": "0",
-      "transaction_type": "M",
-      "shares_after_transaction": "44177.1140"
     }
   ]
 }
