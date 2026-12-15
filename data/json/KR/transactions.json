@@ -1,11 +1,11 @@
 {
   "ticker": "KR",
-  "last_updated": "2026-12-13T23:37:09.302094",
+  "last_updated": "2026-12-15T04:41:33.686765",
   "retention_years": 3,
-  "count": 4,
+  "count": 2,
   "transactions": [
     {
-      "id": 13,
+      "id": 26,
       "issuer_name": "KROGER CO",
       "reporting_owner": "FIKE CARIN L",
       "reporting_owner_cik": "0001703359",
@@ -17,7 +17,7 @@
       "shares_after_transaction": "50655.263"
     },
     {
-      "id": 12,
+      "id": 25,
       "issuer_name": "KROGER CO",
       "reporting_owner": "COSSET YAEL",
       "reporting_owner_cik": "0001694418",
@@ -27,30 +27,6 @@
       "transaction_price": "34.94",
       "transaction_type": "M",
       "shares_after_transaction": "210905"
-    },
-    {
-      "id": 11,
-      "issuer_name": "KROGER CO",
-      "reporting_owner": "Nichols Brian W",
-      "reporting_owner_cik": "0002014240",
-      "reporting_owner_position": "Group VP & Controller",
-      "transaction_date": "2026-12-04",
-      "transaction_shares": "1080",
-      "transaction_price": "69.98",
-      "transaction_type": "S",
-      "shares_after_transaction": "13063"
-    },
-    {
-      "id": 14,
-      "issuer_name": "KROGER CO",
-      "reporting_owner": "FIKE CARIN L",
-      "reporting_owner_cik": "0001703359",
-      "reporting_owner_position": "Vice President and Treasurer",
-      "transaction_date": "2026-12-04",
-      "transaction_shares": "6239",
-      "transaction_price": "28.05",
-      "transaction_type": "M",
-      "shares_after_transaction": "56955.263"
     }
   ]
 }

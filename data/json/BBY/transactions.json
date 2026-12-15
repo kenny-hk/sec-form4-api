@@ -1,20 +1,32 @@
 {
   "ticker": "BBY",
-  "last_updated": "2026-12-07T21:37:23.690355",
+  "last_updated": "2026-12-15T04:41:33.686765",
   "retention_years": 3,
-  "count": 1,
+  "count": 2,
   "transactions": [
     {
-      "id": 614,
+      "id": 408,
+      "issuer_name": "BEST BUY CO INC",
+      "reporting_owner": "Scarlett Kathleen",
+      "reporting_owner_cik": "0001707469",
+      "reporting_owner_position": "SEVP, CHRO",
+      "transaction_date": "2026-12-10",
+      "transaction_shares": "535.0000",
+      "transaction_price": "0.0000",
+      "transaction_type": "F",
+      "shares_after_transaction": "116078.0000"
+    },
+    {
+      "id": 409,
       "issuer_name": "BEST BUY CO INC",
       "reporting_owner": "Hartman Todd G.",
       "reporting_owner_cik": "0001773763",
       "reporting_owner_position": "Chief Legal and Risk Officer",
-      "transaction_date": "2026-11-27",
-      "transaction_shares": "6573.0000",
-      "transaction_price": "51.6500",
-      "transaction_type": "M",
-      "shares_after_transaction": "51120.9498"
+      "transaction_date": "2026-12-10",
+      "transaction_shares": "658.0000",
+      "transaction_price": "0.0000",
+      "transaction_type": "F",
+      "shares_after_transaction": "43889.9498"
     }
   ]
 }

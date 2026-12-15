@@ -2,9 +2,21 @@
   "ticker": "AIZ",
   "year": 2026,
   "quarter": 4,
-  "last_updated": "2026-12-13T23:37:09.302094",
-  "count": 3,
+  "last_updated": "2026-12-15T04:41:33.686765",
+  "count": 2,
   "transactions": [
+    {
+      "id": 2,
+      "issuer_name": "ASSURANT, INC.",
+      "reporting_owner": "MEIER KEITH",
+      "reporting_owner_cik": "0001898425",
+      "reporting_owner_position": "EVP, Chief Financial Officer",
+      "transaction_date": "2026-12-10",
+      "transaction_shares": "1500",
+      "transaction_price": "0",
+      "transaction_type": "G",
+      "shares_after_transaction": "17087.399"
+    },
     {
       "id": 3,
       "issuer_name": "ASSURANT, INC.",
@@ -16,30 +28,6 @@
       "transaction_price": "314.1869",
       "transaction_type": "S",
       "shares_after_transaction": "10764"
-    },
-    {
-      "id": 4,
-      "issuer_name": "ASSURANT, INC.",
-      "reporting_owner": "Campbell Michael P.",
-      "reporting_owner_cik": "0001763031",
-      "reporting_owner_position": "EVP,  Chief Operating Officer",
-      "transaction_date": "2026-12-03",
-      "transaction_shares": "7000",
-      "transaction_price": "310.9458",
-      "transaction_type": "S",
-      "shares_after_transaction": "20296.37"
-    },
-    {
-      "id": 5,
-      "issuer_name": "ASSURANT, INC.",
-      "reporting_owner": "DiRienzo Dimitry",
-      "reporting_owner_cik": "0001821296",
-      "reporting_owner_position": "SVP, CAO, Controller",
-      "transaction_date": "2026-12-03",
-      "transaction_shares": "283",
-      "transaction_price": "311.65",
-      "transaction_type": "S",
-      "shares_after_transaction": "2239"
     }
   ]
 }

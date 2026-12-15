@@ -2,11 +2,23 @@
   "ticker": "HSY",
   "year": 2026,
   "quarter": 4,
-  "last_updated": "2026-12-13T23:37:09.302094",
+  "last_updated": "2026-12-15T04:41:33.686765",
   "count": 2,
   "transactions": [
     {
-      "id": 232,
+      "id": 243,
+      "issuer_name": "HERSHEY CO",
+      "reporting_owner": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
+      "reporting_owner_cik": "0000938543",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-12-10",
+      "transaction_shares": "2850",
+      "transaction_price": "174.7863",
+      "transaction_type": "S",
+      "shares_after_transaction": "193269"
+    },
+    {
+      "id": 242,
       "issuer_name": "HERSHEY CO",
       "reporting_owner": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
       "reporting_owner_cik": "0000938543",
@@ -16,18 +28,6 @@
       "transaction_price": "180.6325",
       "transaction_type": "S",
       "shares_after_transaction": "224382"
-    },
-    {
-      "id": 233,
-      "issuer_name": "HERSHEY CO",
-      "reporting_owner": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
-      "reporting_owner_cik": "0000938543",
-      "reporting_owner_position": null,
-      "transaction_date": "2026-12-03",
-      "transaction_shares": "174",
-      "transaction_price": "172.4872",
-      "transaction_type": "S",
-      "shares_after_transaction": "245945"
     }
   ]
 }
