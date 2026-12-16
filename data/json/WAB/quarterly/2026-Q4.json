@@ -2,11 +2,23 @@
   "ticker": "WAB",
   "year": 2026,
   "quarter": 4,
-  "last_updated": "2026-12-15T04:41:33.686765",
+  "last_updated": "2026-12-16T03:42:02.174401",
   "count": 3,
   "transactions": [
     {
-      "id": 61,
+      "id": 314,
+      "issuer_name": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+      "reporting_owner": "Freeland Richard Joseph",
+      "reporting_owner_cik": "0001327988",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-12-14",
+      "transaction_shares": "367",
+      "transaction_price": "0",
+      "transaction_type": "A",
+      "shares_after_transaction": "367"
+    },
+    {
+      "id": 316,
       "issuer_name": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
       "reporting_owner": "Schweitzer Pascal",
       "reporting_owner_cik": "0001767838",
@@ -18,7 +30,7 @@
       "shares_after_transaction": "15941"
     },
     {
-      "id": 59,
+      "id": 315,
       "issuer_name": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
       "reporting_owner": "Schweitzer Pascal",
       "reporting_owner_cik": "0001767838",
@@ -28,18 +40,6 @@
       "transaction_price": "293.385",
       "transaction_type": "S",
       "shares_after_transaction": "18608"
-    },
-    {
-      "id": 60,
-      "issuer_name": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
-      "reporting_owner": "Mastalerz John A Jr",
-      "reporting_owner_cik": "0001599216",
-      "reporting_owner_position": "SVP Fin, Corp Controller, CAO",
-      "transaction_date": "2026-12-07",
-      "transaction_shares": "250",
-      "transaction_price": "0",
-      "transaction_type": "G",
-      "shares_after_transaction": "7343"
     }
   ]
 }

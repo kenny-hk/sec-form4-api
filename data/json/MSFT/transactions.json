@@ -1,11 +1,35 @@
 {
   "ticker": "MSFT",
-  "last_updated": "2026-12-15T04:41:33.686765",
+  "last_updated": "2026-12-16T03:42:02.174401",
   "retention_years": 3,
-  "count": 4,
+  "count": 3,
   "transactions": [
     {
-      "id": 246,
+      "id": 105,
+      "issuer_name": "MICROSOFT CORP",
+      "reporting_owner": "Coleman Amy",
+      "reporting_owner_cik": "0002062356",
+      "reporting_owner_position": "EVP, Chief Human Resources Off",
+      "transaction_date": "2026-12-15",
+      "transaction_shares": "35.943",
+      "transaction_price": "428.19",
+      "transaction_type": "F",
+      "shares_after_transaction": "50351.2151"
+    },
+    {
+      "id": 107,
+      "issuer_name": "MICROSOFT CORP",
+      "reporting_owner": "Jolla Alice L.",
+      "reporting_owner_cik": "0001819285",
+      "reporting_owner_position": "Chief Accounting Officer",
+      "transaction_date": "2026-12-15",
+      "transaction_shares": "123.166",
+      "transaction_price": "428.19",
+      "transaction_type": "F",
+      "shares_after_transaction": "80553.5486"
+    },
+    {
+      "id": 113,
       "issuer_name": "MICROSOFT CORP",
       "reporting_owner": "Hood Amy",
       "reporting_owner_cik": "0001576843",
@@ -15,42 +39,6 @@
       "transaction_price": "0",
       "transaction_type": "G",
       "shares_after_transaction": "525974.427"
-    },
-    {
-      "id": 251,
-      "issuer_name": "MICROSOFT CORP",
-      "reporting_owner": "SCHARF CHARLES W",
-      "reporting_owner_cik": "0001195358",
-      "reporting_owner_position": null,
-      "transaction_date": "2026-12-07",
-      "transaction_shares": "137",
-      "transaction_price": "0",
-      "transaction_type": "A",
-      "shares_after_transaction": "45303"
-    },
-    {
-      "id": 257,
-      "issuer_name": "MICROSOFT CORP",
-      "reporting_owner": "List Teri",
-      "reporting_owner_cik": "0001529370",
-      "reporting_owner_position": null,
-      "transaction_date": "2026-12-07",
-      "transaction_shares": "137",
-      "transaction_price": "0",
-      "transaction_type": "A",
-      "shares_after_transaction": "137"
-    },
-    {
-      "id": 262,
-      "issuer_name": "MICROSOFT CORP",
-      "reporting_owner": "STANTON JOHN W",
-      "reporting_owner_cik": "0000904858",
-      "reporting_owner_position": null,
-      "transaction_date": "2026-12-07",
-      "transaction_shares": "137",
-      "transaction_price": "0",
-      "transaction_type": "A",
-      "shares_after_transaction": "84316"
     }
   ]
 }

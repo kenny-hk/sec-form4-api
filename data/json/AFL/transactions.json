@@ -1,11 +1,23 @@
 {
   "ticker": "AFL",
-  "last_updated": "2026-12-15T04:41:33.686765",
+  "last_updated": "2026-12-16T03:42:02.174401",
   "retention_years": 3,
   "count": 8,
   "transactions": [
     {
       "id": 440,
+      "issuer_name": "AFLAC INC",
+      "reporting_owner": "Japan Post Holdings Co., Ltd.",
+      "reporting_owner_cik": "0001783464",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-12-11",
+      "transaction_shares": "6700",
+      "transaction_price": "117.21",
+      "transaction_type": "S",
+      "shares_after_transaction": "49820499"
+    },
+    {
+      "id": 447,
       "issuer_name": "AFLAC INC",
       "reporting_owner": "Japan Post Holdings Co., Ltd.",
       "reporting_owner_cik": "0001783464",
@@ -17,7 +29,7 @@
       "shares_after_transaction": "49831259"
     },
     {
-      "id": 437,
+      "id": 445,
       "issuer_name": "AFLAC INC",
       "reporting_owner": "Japan Post Holdings Co., Ltd.",
       "reporting_owner_cik": "0001783464",
@@ -29,19 +41,7 @@
       "shares_after_transaction": "49838549"
     },
     {
-      "id": 436,
-      "issuer_name": "AFLAC INC",
-      "reporting_owner": "TILLMAN AUDREY B",
-      "reporting_owner_cik": "0001422863",
-      "reporting_owner_position": "Sr. Executive Vice President",
-      "transaction_date": "2026-12-08",
-      "transaction_shares": "915",
-      "transaction_price": "0",
-      "transaction_type": "G",
-      "shares_after_transaction": "256704"
-    },
-    {
-      "id": 438,
+      "id": 441,
       "issuer_name": "AFLAC INC",
       "reporting_owner": "LAKE CHARLES D II",
       "reporting_owner_cik": "0001144994",
@@ -65,19 +65,19 @@
       "shares_after_transaction": "49849099"
     },
     {
-      "id": 435,
+      "id": 444,
       "issuer_name": "AFLAC INC",
-      "reporting_owner": "AMOS DANIEL P",
-      "reporting_owner_cik": "0001075275",
-      "reporting_owner_position": "Chairman of the Board, CEO",
-      "transaction_date": "2026-12-07",
-      "transaction_shares": "82990",
+      "reporting_owner": "TILLMAN AUDREY B",
+      "reporting_owner_cik": "0001422863",
+      "reporting_owner_position": "Sr. Executive Vice President",
+      "transaction_date": "2026-12-08",
+      "transaction_shares": "915",
       "transaction_price": "0",
       "transaction_type": "G",
-      "shares_after_transaction": "602858"
+      "shares_after_transaction": "256704"
     },
     {
-      "id": 439,
+      "id": 443,
       "issuer_name": "AFLAC INC",
       "reporting_owner": "Japan Post Holdings Co., Ltd.",
       "reporting_owner_cik": "0001783464",
@@ -89,16 +89,16 @@
       "shares_after_transaction": "49859970"
     },
     {
-      "id": 441,
+      "id": 446,
       "issuer_name": "AFLAC INC",
-      "reporting_owner": "Japan Post Holdings Co., Ltd.",
-      "reporting_owner_cik": "0001783464",
-      "reporting_owner_position": null,
-      "transaction_date": "2026-12-04",
-      "transaction_shares": "4569",
-      "transaction_price": "123.32",
-      "transaction_type": "S",
-      "shares_after_transaction": "49877530"
+      "reporting_owner": "AMOS DANIEL P",
+      "reporting_owner_cik": "0001075275",
+      "reporting_owner_position": "Chairman of the Board, CEO",
+      "transaction_date": "2026-12-07",
+      "transaction_shares": "82990",
+      "transaction_price": "0",
+      "transaction_type": "G",
+      "shares_after_transaction": "602858"
     }
   ]
 }
