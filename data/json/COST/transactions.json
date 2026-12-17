@@ -1,20 +1,44 @@
 {
   "ticker": "COST",
-  "last_updated": "2026-12-15T04:41:33.686765",
+  "last_updated": "2026-12-17T15:02:06.542645",
   "retention_years": 3,
-  "count": 1,
+  "count": 3,
   "transactions": [
     {
-      "id": 83,
+      "id": 104,
       "issuer_name": "COSTCO WHOLESALE CORP /NEW",
-      "reporting_owner": "POLIT JAVIER",
-      "reporting_owner_cik": "0001852700",
+      "reporting_owner": "Barbre Tiffany Marie",
+      "reporting_owner_cik": "0002076006",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-12-14",
+      "transaction_shares": "1201.69",
+      "transaction_price": "1034.5805",
+      "transaction_type": "S",
+      "shares_after_transaction": "5516.54"
+    },
+    {
+      "id": 105,
+      "issuer_name": "COSTCO WHOLESALE CORP /NEW",
+      "reporting_owner": "MILLERCHIP GARY",
+      "reporting_owner_cik": "0001771770",
       "reporting_owner_position": "Executive Vice President",
-      "transaction_date": "2026-12-04",
-      "transaction_shares": "236.369",
-      "transaction_price": "0",
-      "transaction_type": "A",
-      "shares_after_transaction": "12983.345"
+      "transaction_date": "2026-12-14",
+      "transaction_shares": "1981.709",
+      "transaction_price": "1037.535",
+      "transaction_type": "S",
+      "shares_after_transaction": "18310.175"
+    },
+    {
+      "id": 106,
+      "issuer_name": "COSTCO WHOLESALE CORP /NEW",
+      "reporting_owner": "Riel Pierre",
+      "reporting_owner_cik": "0001916969",
+      "reporting_owner_position": "Executive Vice President",
+      "transaction_date": "2026-12-14",
+      "transaction_shares": "3833",
+      "transaction_price": "1036.95",
+      "transaction_type": "S",
+      "shares_after_transaction": "10413.225"
     }
   ]
 }

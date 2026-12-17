@@ -1,20 +1,32 @@
 {
   "ticker": "AVGO",
-  "last_updated": "2026-10-02T14:35:54.328907",
+  "last_updated": "2026-12-17T15:02:06.542645",
   "retention_years": 3,
-  "count": 1,
+  "count": 2,
   "transactions": [
     {
-      "id": 92,
+      "id": 583,
       "issuer_name": "Broadcom Inc.",
       "reporting_owner": "SAMUELI HENRY",
       "reporting_owner_cik": "0001201633",
       "reporting_owner_position": null,
-      "transaction_date": "2026-09-23",
-      "transaction_shares": "22624",
-      "transaction_price": "354.75",
+      "transaction_date": "2026-12-14",
+      "transaction_shares": "25271",
+      "transaction_price": "349.35",
       "transaction_type": "S",
-      "shares_after_transaction": "29961416"
+      "shares_after_transaction": "35784953"
+    },
+    {
+      "id": 584,
+      "issuer_name": "Broadcom Inc.",
+      "reporting_owner": "SAMUELI HENRY",
+      "reporting_owner_cik": "0001201633",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-12-14",
+      "transaction_shares": "2431",
+      "transaction_price": "349.46",
+      "transaction_type": "S",
+      "shares_after_transaction": "29911391"
     }
   ]
 }

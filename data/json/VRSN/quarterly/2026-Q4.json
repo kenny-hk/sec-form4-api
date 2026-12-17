@@ -2,32 +2,44 @@
   "ticker": "VRSN",
   "year": 2026,
   "quarter": 4,
-  "last_updated": "2026-12-16T18:48:40.425496",
-  "count": 2,
+  "last_updated": "2026-12-17T15:02:06.542645",
+  "count": 3,
   "transactions": [
     {
-      "id": 131,
+      "id": 154,
+      "issuer_name": "VERISIGN INC/CA",
+      "reporting_owner": "McPherson Danny R",
+      "reporting_owner_cik": "0001940987",
+      "reporting_owner_position": "EVP - Technology & CSO",
+      "transaction_date": "2026-12-15",
+      "transaction_shares": "20.8076",
+      "transaction_price": "324.29",
+      "transaction_type": "F",
+      "shares_after_transaction": "29849.034"
+    },
+    {
+      "id": 155,
+      "issuer_name": "VERISIGN INC/CA",
+      "reporting_owner": "CALYS JOHN",
+      "reporting_owner_cik": "0001530819",
+      "reporting_owner_position": "EVP, Chief Financial Officer",
+      "transaction_date": "2026-12-15",
+      "transaction_shares": "72.792",
+      "transaction_price": "324.29",
+      "transaction_type": "F",
+      "shares_after_transaction": "30641.4776"
+    },
+    {
+      "id": 156,
       "issuer_name": "VERISIGN INC/CA",
       "reporting_owner": "BIDZOS D JAMES",
       "reporting_owner_cik": "0001204816",
       "reporting_owner_position": "Exec. Chairman, Pres, & CEO",
-      "transaction_date": "2026-12-08",
-      "transaction_shares": "1080",
-      "transaction_price": "326.607",
+      "transaction_date": "2026-12-15",
+      "transaction_shares": "340",
+      "transaction_price": "324.7182",
       "transaction_type": "S",
-      "shares_after_transaction": "348411.0151"
-    },
-    {
-      "id": 132,
-      "issuer_name": "VERISIGN INC/CA",
-      "reporting_owner": "Indelicarto Thomas C",
-      "reporting_owner_cik": "0001624651",
-      "reporting_owner_position": "EVP, Gen Counsel & Secretary",
-      "transaction_date": "2026-12-08",
-      "transaction_shares": "500",
-      "transaction_price": "326.56",
-      "transaction_type": "S",
-      "shares_after_transaction": "29229.2166"
+      "shares_after_transaction": "345851.0151"
     }
   ]
 }

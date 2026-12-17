@@ -2,11 +2,35 @@
   "ticker": "HSY",
   "year": 2026,
   "quarter": 4,
-  "last_updated": "2026-12-16T18:48:40.425496",
-  "count": 3,
+  "last_updated": "2026-12-17T15:02:06.542645",
+  "count": 4,
   "transactions": [
     {
-      "id": 253,
+      "id": 300,
+      "issuer_name": "HERSHEY CO",
+      "reporting_owner": "Hulays David",
+      "reporting_owner_cik": "0002154382",
+      "reporting_owner_position": "Chief Financial Officer",
+      "transaction_date": "2026-12-14",
+      "transaction_shares": "1631",
+      "transaction_price": "178.29",
+      "transaction_type": "F",
+      "shares_after_transaction": "22343"
+    },
+    {
+      "id": 301,
+      "issuer_name": "HERSHEY CO",
+      "reporting_owner": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
+      "reporting_owner_cik": "0000938543",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-12-14",
+      "transaction_shares": "192",
+      "transaction_price": "176.8924",
+      "transaction_type": "S",
+      "shares_after_transaction": "2175927"
+    },
+    {
+      "id": 302,
       "issuer_name": "HERSHEY CO",
       "reporting_owner": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
       "reporting_owner_cik": "0000938543",
@@ -18,7 +42,7 @@
       "shares_after_transaction": "2176119"
     },
     {
-      "id": 252,
+      "id": 299,
       "issuer_name": "HERSHEY CO",
       "reporting_owner": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
       "reporting_owner_cik": "0000938543",
@@ -28,18 +52,6 @@
       "transaction_price": "174.7863",
       "transaction_type": "S",
       "shares_after_transaction": "193269"
-    },
-    {
-      "id": 251,
-      "issuer_name": "HERSHEY CO",
-      "reporting_owner": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
-      "reporting_owner_cik": "0000938543",
-      "reporting_owner_position": null,
-      "transaction_date": "2026-12-07",
-      "transaction_shares": "1737",
-      "transaction_price": "180.6325",
-      "transaction_type": "S",
-      "shares_after_transaction": "224382"
     }
   ]
 }
