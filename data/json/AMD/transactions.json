@@ -1,23 +1,35 @@
 {
   "ticker": "AMD",
-  "last_updated": "2026-12-17T15:02:06.542645",
+  "last_updated": "2026-12-18T14:50:52.782467",
   "retention_years": 3,
-  "count": 2,
+  "count": 4,
   "transactions": [
     {
-      "id": 268,
+      "id": 398,
       "issuer_name": "ADVANCED MICRO DEVICES INC",
       "reporting_owner": "Su Lisa T",
       "reporting_owner_cik": "0001405109",
       "reporting_owner_position": "Chair, President & CEO",
-      "transaction_date": "2026-12-11",
-      "transaction_shares": "35000",
-      "transaction_price": "0",
-      "transaction_type": "G",
-      "shares_after_transaction": "2926264"
+      "transaction_date": "2026-12-15",
+      "transaction_shares": "7920",
+      "transaction_price": "410.05",
+      "transaction_type": "S",
+      "shares_after_transaction": "2918344"
     },
     {
-      "id": 269,
+      "id": 399,
+      "issuer_name": "ADVANCED MICRO DEVICES INC",
+      "reporting_owner": "Norrod Forrest Eugene",
+      "reporting_owner_cik": "0001622864",
+      "reporting_owner_position": "EVP,Networking & Systems Strat",
+      "transaction_date": "2026-12-15",
+      "transaction_shares": "480",
+      "transaction_price": "410.53",
+      "transaction_type": "S",
+      "shares_after_transaction": "343207"
+    },
+    {
+      "id": 396,
       "issuer_name": "ADVANCED MICRO DEVICES INC",
       "reporting_owner": "GRASBY PAUL DARREN",
       "reporting_owner_cik": "0001768248",
@@ -27,6 +39,18 @@
       "transaction_price": "422.79",
       "transaction_type": "S",
       "shares_after_transaction": "110470"
+    },
+    {
+      "id": 397,
+      "issuer_name": "ADVANCED MICRO DEVICES INC",
+      "reporting_owner": "Su Lisa T",
+      "reporting_owner_cik": "0001405109",
+      "reporting_owner_position": "Chair, President & CEO",
+      "transaction_date": "2026-12-11",
+      "transaction_shares": "35000",
+      "transaction_price": "0",
+      "transaction_type": "G",
+      "shares_after_transaction": "2926264"
     }
   ]
 }

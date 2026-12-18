@@ -1,11 +1,47 @@
 {
   "ticker": "AFL",
-  "last_updated": "2026-12-17T15:02:06.542645",
+  "last_updated": "2026-12-18T14:50:52.782467",
   "retention_years": 3,
-  "count": 6,
+  "count": 7,
   "transactions": [
     {
-      "id": 487,
+      "id": 296,
+      "issuer_name": "AFLAC INC",
+      "reporting_owner": "Lloyd Karole",
+      "reporting_owner_cik": "0001694416",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-12-16",
+      "transaction_shares": "5323",
+      "transaction_price": "111.64",
+      "transaction_type": "S",
+      "shares_after_transaction": "45244"
+    },
+    {
+      "id": 300,
+      "issuer_name": "AFLAC INC",
+      "reporting_owner": "Japan Post Holdings Co., Ltd.",
+      "reporting_owner_cik": "0001783464",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-12-16",
+      "transaction_shares": "10600",
+      "transaction_price": "112.27",
+      "transaction_type": "S",
+      "shares_after_transaction": "49784899"
+    },
+    {
+      "id": 298,
+      "issuer_name": "AFLAC INC",
+      "reporting_owner": "Japan Post Holdings Co., Ltd.",
+      "reporting_owner_cik": "0001783464",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-12-15",
+      "transaction_shares": "6300",
+      "transaction_price": "111.67",
+      "transaction_type": "S",
+      "shares_after_transaction": "49799899"
+    },
+    {
+      "id": 299,
       "issuer_name": "AFLAC INC",
       "reporting_owner": "Japan Post Holdings Co., Ltd.",
       "reporting_owner_cik": "0001783464",
@@ -17,7 +53,7 @@
       "shares_after_transaction": "49814340"
     },
     {
-      "id": 492,
+      "id": 297,
       "issuer_name": "AFLAC INC",
       "reporting_owner": "Japan Post Holdings Co., Ltd.",
       "reporting_owner_cik": "0001783464",
@@ -29,7 +65,7 @@
       "shares_after_transaction": "49820499"
     },
     {
-      "id": 490,
+      "id": 302,
       "issuer_name": "AFLAC INC",
       "reporting_owner": "Japan Post Holdings Co., Ltd.",
       "reporting_owner_cik": "0001783464",
@@ -41,7 +77,7 @@
       "shares_after_transaction": "49831259"
     },
     {
-      "id": 488,
+      "id": 301,
       "issuer_name": "AFLAC INC",
       "reporting_owner": "Japan Post Holdings Co., Ltd.",
       "reporting_owner_cik": "0001783464",
@@ -51,30 +87,6 @@
       "transaction_price": "124.47",
       "transaction_type": "S",
       "shares_after_transaction": "49838549"
-    },
-    {
-      "id": 489,
-      "issuer_name": "AFLAC INC",
-      "reporting_owner": "LAKE CHARLES D II",
-      "reporting_owner_cik": "0001144994",
-      "reporting_owner_position": "Chairman & Rep. Director, ALIJ",
-      "transaction_date": "2026-12-08",
-      "transaction_shares": "18242",
-      "transaction_price": "125.085",
-      "transaction_type": "S",
-      "shares_after_transaction": "32495"
-    },
-    {
-      "id": 491,
-      "issuer_name": "AFLAC INC",
-      "reporting_owner": "Japan Post Holdings Co., Ltd.",
-      "reporting_owner_cik": "0001783464",
-      "reporting_owner_position": null,
-      "transaction_date": "2026-12-08",
-      "transaction_shares": "10600",
-      "transaction_price": "124.93",
-      "transaction_type": "S",
-      "shares_after_transaction": "49849099"
     }
   ]
 }
