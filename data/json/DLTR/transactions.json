@@ -1,11 +1,23 @@
 {
   "ticker": "DLTR",
-  "last_updated": "2026-12-18T14:50:52.782467",
+  "last_updated": "2026-12-19T13:59:44.404229",
   "retention_years": 3,
   "count": 2,
   "transactions": [
     {
-      "id": 309,
+      "id": 316,
+      "issuer_name": "DOLLAR TREE, INC.",
+      "reporting_owner": "Maheshwari Aditya",
+      "reporting_owner_cik": "0001804693",
+      "reporting_owner_position": "Chief Accounting Officer",
+      "transaction_date": "2026-12-16",
+      "transaction_shares": "1950",
+      "transaction_price": "146",
+      "transaction_type": "S",
+      "shares_after_transaction": "15455"
+    },
+    {
+      "id": 315,
       "issuer_name": "DOLLAR TREE, INC.",
       "reporting_owner": "Aflatooni Robert",
       "reporting_owner_cik": "0001940095",
@@ -15,18 +27,6 @@
       "transaction_price": "146.2131",
       "transaction_type": "S",
       "shares_after_transaction": "23090"
-    },
-    {
-      "id": 308,
-      "issuer_name": "DOLLAR TREE, INC.",
-      "reporting_owner": "Maheshwari Aditya",
-      "reporting_owner_cik": "0001804693",
-      "reporting_owner_position": "Chief Accounting Officer",
-      "transaction_date": "2024-08-02",
-      "transaction_shares": "1256",
-      "transaction_price": "0",
-      "transaction_type": "A",
-      "shares_after_transaction": "7261"
     }
   ]
 }

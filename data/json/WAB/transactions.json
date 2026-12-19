@@ -1,11 +1,23 @@
 {
   "ticker": "WAB",
-  "last_updated": "2026-12-18T14:50:52.782467",
+  "last_updated": "2026-12-19T13:59:44.404229",
   "retention_years": 3,
   "count": 2,
   "transactions": [
     {
-      "id": 63,
+      "id": 73,
+      "issuer_name": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
+      "reporting_owner": "DeNinno David L",
+      "reporting_owner_cik": "0001543091",
+      "reporting_owner_position": "Exec VP, General Counsel, Sec.",
+      "transaction_date": "2026-12-17",
+      "transaction_shares": "6000",
+      "transaction_price": "277.84",
+      "transaction_type": "S",
+      "shares_after_transaction": "49128"
+    },
+    {
+      "id": 72,
       "issuer_name": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
       "reporting_owner": "Freeland Richard Joseph",
       "reporting_owner_cik": "0001327988",
@@ -15,18 +27,6 @@
       "transaction_price": "0",
       "transaction_type": "A",
       "shares_after_transaction": "367"
-    },
-    {
-      "id": 64,
-      "issuer_name": "WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP",
-      "reporting_owner": "Schweitzer Pascal",
-      "reporting_owner_cik": "0001767838",
-      "reporting_owner_position": "President Transit",
-      "transaction_date": "2026-12-10",
-      "transaction_shares": "1334",
-      "transaction_price": "286.625",
-      "transaction_type": "S",
-      "shares_after_transaction": "15941"
     }
   ]
 }
