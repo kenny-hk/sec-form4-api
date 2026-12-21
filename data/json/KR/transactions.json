@@ -1,20 +1,56 @@
 {
   "ticker": "KR",
-  "last_updated": "2026-12-16T18:48:40.425496",
+  "last_updated": "2026-12-21T17:46:52.995343",
   "retention_years": 3,
-  "count": 1,
+  "count": 4,
   "transactions": [
     {
-      "id": 24,
+      "id": 205,
       "issuer_name": "KROGER CO",
-      "reporting_owner": "FIKE CARIN L",
-      "reporting_owner_cik": "0001703359",
-      "reporting_owner_position": "Vice President and Treasurer",
-      "transaction_date": "2026-12-08",
-      "transaction_shares": "61",
-      "transaction_price": "69.51",
+      "reporting_owner": "SARGENT RONALD",
+      "reporting_owner_cik": "0001180656",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-12-18",
+      "transaction_shares": "42206",
+      "transaction_price": "68.76",
       "transaction_type": "F",
-      "shares_after_transaction": "50655.263"
+      "shares_after_transaction": "220708"
+    },
+    {
+      "id": 206,
+      "issuer_name": "KROGER CO",
+      "reporting_owner": "Faust Nathan T.",
+      "reporting_owner_cik": "0002151717",
+      "reporting_owner_position": "Executive Vice President",
+      "transaction_date": "2026-12-18",
+      "transaction_shares": "9454",
+      "transaction_price": "0",
+      "transaction_type": "A",
+      "shares_after_transaction": "9454"
+    },
+    {
+      "id": 207,
+      "issuer_name": "KROGER CO",
+      "reporting_owner": "Ibbotson Mark R.",
+      "reporting_owner_cik": "0002154844",
+      "reporting_owner_position": "Executive Vice President",
+      "transaction_date": "2026-12-18",
+      "transaction_shares": "18180",
+      "transaction_price": "0",
+      "transaction_type": "A",
+      "shares_after_transaction": "18180"
+    },
+    {
+      "id": 208,
+      "issuer_name": "KROGER CO",
+      "reporting_owner": "Adcock Mary Ellen",
+      "reporting_owner_cik": "0001676766",
+      "reporting_owner_position": "Executive Vice President",
+      "transaction_date": "2026-12-18",
+      "transaction_shares": "710",
+      "transaction_price": "68.76",
+      "transaction_type": "F",
+      "shares_after_transaction": "174523"
     }
   ]
 }

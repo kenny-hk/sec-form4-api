@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T14:13:58.526087",
+  "last_updated": "2026-12-21T17:46:53.594298",
   "large_transactions": [
     {
       "ticker": "SYY",
@@ -242,6 +242,17 @@
       "price": "60.76",
       "type": "M",
       "value": 3038000.0
+    },
+    {
+      "ticker": "KR",
+      "company": "KROGER CO",
+      "insider": "SARGENT RONALD",
+      "position": null,
+      "date": "2026-12-18",
+      "shares": "42206",
+      "price": "68.76",
+      "type": "F",
+      "value": 2902084.56
     },
     {
       "ticker": "AVGO",
@@ -649,6 +660,17 @@
       "price": "253.43",
       "type": "M",
       "value": 981787.8200000001
+    },
+    {
+      "ticker": "KEYS",
+      "company": "Keysight Technologies, Inc.",
+      "insider": "Dhanasekaran Satish",
+      "position": "President and CEO",
+      "date": "2026-12-17",
+      "shares": "3000",
+      "price": "325.1882",
+      "type": "S",
+      "value": 975564.6
     },
     {
       "ticker": "MDT",
@@ -1078,31 +1100,97 @@
       "price": "118",
       "type": "S",
       "value": 472000.0
-    },
-    {
-      "ticker": "RJF",
-      "company": "RAYMOND JAMES FINANCIAL INC",
-      "insider": "Haynes Morgan Tarazeta J",
-      "position": "Chief Audit Executive",
-      "date": "2026-12-10",
-      "shares": "3040.0000",
-      "price": "155.1708",
-      "type": "S",
-      "value": 471719.232
-    },
-    {
-      "ticker": "DPZ",
-      "company": "DOMINOS PIZZA INC",
-      "insider": "GARRIDO FRANK",
-      "position": "EVP, Chief Restaurant Officer",
-      "date": "2026-12-16",
-      "shares": "1246",
-      "price": "364.02",
-      "type": "S",
-      "value": 453568.92
     }
   ],
   "recent_transactions": [
+    {
+      "ticker": "NDSN",
+      "company": "NORDSON CORP",
+      "insider": "Siddiqui Sarah",
+      "position": "EVP, CHRO",
+      "date": "2026-12-18",
+      "shares": "94",
+      "price": "324.57",
+      "type": "F",
+      "value": 30509.579999999998
+    },
+    {
+      "ticker": "NDSN",
+      "company": "NORDSON CORP",
+      "insider": "Hopgood Daniel Roy",
+      "position": "EVP, CFO",
+      "date": "2026-12-18",
+      "shares": "175",
+      "price": "324.57",
+      "type": "F",
+      "value": 56799.75
+    },
+    {
+      "ticker": "NDSN",
+      "company": "NORDSON CORP",
+      "insider": "MCDONOUGH JENNIFER L",
+      "position": "EVP, GC, and Secretary",
+      "date": "2026-12-18",
+      "shares": "107",
+      "price": "324.57",
+      "type": "F",
+      "value": 34728.99
+    },
+    {
+      "ticker": "NDSN",
+      "company": "NORDSON CORP",
+      "insider": "Rutledge Joseph M",
+      "position": "VP, CAO",
+      "date": "2026-12-18",
+      "shares": "21",
+      "price": "324.57",
+      "type": "F",
+      "value": 6815.97
+    },
+    {
+      "ticker": "NDSN",
+      "company": "NORDSON CORP",
+      "insider": "Kelley Joseph P",
+      "position": "Executive Vice President",
+      "date": "2026-12-18",
+      "shares": "204",
+      "price": "324.57",
+      "type": "F",
+      "value": 66212.28
+    },
+    {
+      "ticker": "NDSN",
+      "company": "NORDSON CORP",
+      "insider": "Subramanian Srinivas",
+      "position": "Executive Vice President",
+      "date": "2026-12-18",
+      "shares": "88",
+      "price": "324.57",
+      "type": "F",
+      "value": 28562.16
+    },
+    {
+      "ticker": "NDSN",
+      "company": "NORDSON CORP",
+      "insider": "Hall Justin E",
+      "position": "EVP",
+      "date": "2026-12-18",
+      "shares": "21",
+      "price": "324.57",
+      "type": "F",
+      "value": 6815.97
+    },
+    {
+      "ticker": "NDSN",
+      "company": "NORDSON CORP",
+      "insider": "NAGARAJAN SUNDARAM",
+      "position": "President and CEO",
+      "date": "2026-12-18",
+      "shares": "722",
+      "price": "324.57",
+      "type": "F",
+      "value": 234339.54
+    },
     {
       "ticker": "ON",
       "company": "ON SEMICONDUCTOR CORP",
@@ -1148,6 +1236,50 @@
       "value": 472000.0
     },
     {
+      "ticker": "KR",
+      "company": "KROGER CO",
+      "insider": "Adcock Mary Ellen",
+      "position": "Executive Vice President",
+      "date": "2026-12-18",
+      "shares": "710",
+      "price": "68.76",
+      "type": "F",
+      "value": 48819.600000000006
+    },
+    {
+      "ticker": "KR",
+      "company": "KROGER CO",
+      "insider": "Ibbotson Mark R.",
+      "position": "Executive Vice President",
+      "date": "2026-12-18",
+      "shares": "18180",
+      "price": "0",
+      "type": "A",
+      "value": 0.0
+    },
+    {
+      "ticker": "KR",
+      "company": "KROGER CO",
+      "insider": "Faust Nathan T.",
+      "position": "Executive Vice President",
+      "date": "2026-12-18",
+      "shares": "9454",
+      "price": "0",
+      "type": "A",
+      "value": 0.0
+    },
+    {
+      "ticker": "KR",
+      "company": "KROGER CO",
+      "insider": "SARGENT RONALD",
+      "position": null,
+      "date": "2026-12-18",
+      "shares": "42206",
+      "price": "68.76",
+      "type": "F",
+      "value": 2902084.56
+    },
+    {
       "ticker": "SRE",
       "company": "SEMPRA",
       "insider": "Winn Caroline Ann",
@@ -1165,6 +1297,17 @@
       "position": "Executive Vice President & CTO",
       "date": "2026-12-18",
       "shares": "9000",
+      "price": "0",
+      "type": "G",
+      "value": 0.0
+    },
+    {
+      "ticker": "TSN",
+      "company": "TYSON FOODS, INC.",
+      "insider": "TYSON JOHN H",
+      "position": "Chairman of the Board",
+      "date": "2026-12-17",
+      "shares": "200000",
       "price": "0",
       "type": "G",
       "value": 0.0
@@ -1212,6 +1355,17 @@
       "price": "118.5656",
       "type": "S",
       "value": 1556173.5
+    },
+    {
+      "ticker": "DELL",
+      "company": "Dell Technologies Inc.",
+      "insider": "CLARKE JEFFREY W",
+      "position": "COO & Vice Chairman",
+      "date": "2026-12-17",
+      "shares": "25500",
+      "price": "0",
+      "type": "G",
+      "value": 0.0
     },
     {
       "ticker": "JKHY",
@@ -1289,6 +1443,39 @@
       "price": "240.0456",
       "type": "S",
       "value": 480091.2
+    },
+    {
+      "ticker": "KEYS",
+      "company": "Keysight Technologies, Inc.",
+      "insider": "Dhanasekaran Satish",
+      "position": "President and CEO",
+      "date": "2026-12-17",
+      "shares": "3000",
+      "price": "325.1882",
+      "type": "S",
+      "value": 975564.6
+    },
+    {
+      "ticker": "CMI",
+      "company": "CUMMINS INC",
+      "insider": "Fetch Bonnie J",
+      "position": "EVP & President - Operations",
+      "date": "2026-12-17",
+      "shares": "2082.0000",
+      "price": "0.0000",
+      "type": "A",
+      "value": 0.0
+    },
+    {
+      "ticker": "AFL",
+      "company": "AFLAC INC",
+      "insider": "Japan Post Holdings Co., Ltd.",
+      "position": null,
+      "date": "2026-12-17",
+      "shares": "700",
+      "price": "112.73",
+      "type": "S",
+      "value": 78911.0
     },
     {
       "ticker": "SN",
@@ -1465,193 +1652,6 @@
       "price": "0",
       "type": "A",
       "value": 0.0
-    },
-    {
-      "ticker": "VRT",
-      "company": "Vertiv Holdings Co",
-      "insider": "Ryan Paul",
-      "position": "President EMEA",
-      "date": "2026-12-17",
-      "shares": "6.93",
-      "price": "0",
-      "type": "A",
-      "value": 0.0
-    },
-    {
-      "ticker": "VRT",
-      "company": "Vertiv Holdings Co",
-      "insider": "Gill Stephanie L",
-      "position": "Chief Legal Officer & Sec.",
-      "date": "2026-12-17",
-      "shares": "13.18",
-      "price": "0",
-      "type": "A",
-      "value": 0.0
-    },
-    {
-      "ticker": "VRT",
-      "company": "Vertiv Holdings Co",
-      "insider": "Shen Wei",
-      "position": "President, Greater China",
-      "date": "2026-12-17",
-      "shares": "1.22",
-      "price": "0",
-      "type": "A",
-      "value": 0.0
-    },
-    {
-      "ticker": "HIG",
-      "company": "HARTFORD INSURANCE GROUP, INC.",
-      "insider": "Yanosy James",
-      "position": "EVP & Chief Risk Officer",
-      "date": "2026-12-16",
-      "shares": "25.4830",
-      "price": "135.2100",
-      "type": "F",
-      "value": 3445.55643
-    },
-    {
-      "ticker": "GL",
-      "company": "GLOBE LIFE INC.",
-      "insider": "MITCHELL ROBERT BRIAN",
-      "position": "EVP, General Counsel and CRO",
-      "date": "2026-12-16",
-      "shares": "530",
-      "price": "0",
-      "type": "G",
-      "value": 0.0
-    },
-    {
-      "ticker": "ANET",
-      "company": "Arista Networks, Inc.",
-      "insider": "Giancarlo Charles H",
-      "position": null,
-      "date": "2026-12-16",
-      "shares": "468",
-      "price": "195.6174",
-      "type": "S",
-      "value": 91548.94320000001
-    },
-    {
-      "ticker": "ADSK",
-      "company": "Autodesk, Inc.",
-      "insider": "Moorjani Janesh",
-      "position": "EVP, Chief Financial Officer",
-      "date": "2026-12-16",
-      "shares": "4999",
-      "price": "216.88",
-      "type": "F",
-      "value": 1084183.1199999999
-    },
-    {
-      "ticker": "CASY",
-      "company": "CASEYS GENERAL STORES INC",
-      "insider": "Lindsey Katrina S",
-      "position": "Chief Legal Officer",
-      "date": "2026-12-16",
-      "shares": "355",
-      "price": "753.05",
-      "type": "S",
-      "value": 267332.75
-    },
-    {
-      "ticker": "DAL",
-      "company": "DELTA AIR LINES, INC.",
-      "insider": "BERKSHIRE HATHAWAY INC",
-      "position": null,
-      "date": "2026-12-16",
-      "shares": "740290",
-      "price": "79.3953",
-      "type": "P",
-      "value": 58775546.637
-    },
-    {
-      "ticker": "TSLA",
-      "company": "Tesla, Inc.",
-      "insider": "Taneja Vaibhav",
-      "position": "Chief Financial Officer",
-      "date": "2026-12-16",
-      "shares": "7200",
-      "price": "21.03",
-      "type": "M",
-      "value": 151416.0
-    },
-    {
-      "ticker": "KMI",
-      "company": "KINDER MORGAN, INC.",
-      "insider": "Garthwaite Michael P.",
-      "position": "VP (Pres., Products Pipelines)",
-      "date": "2026-12-16",
-      "shares": "1550",
-      "price": "30.899",
-      "type": "S",
-      "value": 47893.450000000004
-    },
-    {
-      "ticker": "AXON",
-      "company": "AXON ENTERPRISE, INC.",
-      "insider": "Mak Jennifer H",
-      "position": "Chief Accounting Officer",
-      "date": "2026-12-16",
-      "shares": "11523",
-      "price": "0",
-      "type": "A",
-      "value": 0.0
-    },
-    {
-      "ticker": "AXON",
-      "company": "AXON ENTERPRISE, INC.",
-      "insider": "Coughlin Elizabeth Reid",
-      "position": "Chief Human Officer",
-      "date": "2026-12-16",
-      "shares": "4407",
-      "price": "0",
-      "type": "A",
-      "value": 0.0
-    },
-    {
-      "ticker": "AXON",
-      "company": "AXON ENTERPRISE, INC.",
-      "insider": "Fields Isaiah",
-      "position": "Chief Legal Officer",
-      "date": "2026-12-16",
-      "shares": "10952",
-      "price": "0",
-      "type": "A",
-      "value": 0.0
-    },
-    {
-      "ticker": "PWR",
-      "company": "QUANTA SERVICES, INC.",
-      "insider": "NOBEL PAUL",
-      "position": "Chief Accounting Officer & SVP",
-      "date": "2026-12-16",
-      "shares": "173",
-      "price": "0",
-      "type": "G",
-      "value": 0.0
-    },
-    {
-      "ticker": "MDT",
-      "company": "Medtronic plc",
-      "insider": "KIIL HARRY SKIP",
-      "position": "EVP & President Cardiovascular",
-      "date": "2026-12-16",
-      "shares": "10190",
-      "price": "93.08",
-      "type": "M",
-      "value": 948485.2
-    },
-    {
-      "ticker": "GD",
-      "company": "GENERAL DYNAMICS CORP",
-      "insider": "HANEY CECIL D",
-      "position": null,
-      "date": "2026-12-16",
-      "shares": "10",
-      "price": "369.16",
-      "type": "A",
-      "value": 3691.6000000000004
     }
   ]
 }
