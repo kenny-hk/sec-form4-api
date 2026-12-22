@@ -2,11 +2,23 @@
   "ticker": "PANW",
   "year": 2026,
   "quarter": 4,
-  "last_updated": "2026-12-21T17:46:52.995343",
+  "last_updated": "2026-12-22T15:45:03.011292",
   "count": 2,
   "transactions": [
     {
-      "id": 471,
+      "id": 487,
+      "issuer_name": "Palo Alto Networks Inc",
+      "reporting_owner": "Bawa Aparna",
+      "reporting_owner_cik": "0001773301",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-12-17",
+      "transaction_shares": "1500",
+      "transaction_price": "456.83",
+      "transaction_type": "S",
+      "shares_after_transaction": "2927"
+    },
+    {
+      "id": 488,
       "issuer_name": "Palo Alto Networks Inc",
       "reporting_owner": "Klarich Lee",
       "reporting_owner_cik": "0001682260",
@@ -16,18 +28,6 @@
       "transaction_price": "421.63",
       "transaction_type": "S",
       "shares_after_transaction": "335015"
-    },
-    {
-      "id": 472,
-      "issuer_name": "Palo Alto Networks Inc",
-      "reporting_owner": "Klarich Lee",
-      "reporting_owner_cik": "0001682260",
-      "reporting_owner_position": "EVP Chief Product & Tech Ofcr",
-      "transaction_date": "2026-12-10",
-      "transaction_shares": "50000",
-      "transaction_price": "0",
-      "transaction_type": "G",
-      "shares_after_transaction": "505070"
     }
   ]
 }
