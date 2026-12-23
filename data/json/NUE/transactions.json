@@ -1,20 +1,32 @@
 {
   "ticker": "NUE",
-  "last_updated": "2026-11-11T16:01:16.725819",
+  "last_updated": "2026-12-23T15:41:48.798199",
   "retention_years": 3,
-  "count": 1,
+  "count": 2,
   "transactions": [
     {
-      "id": 2,
+      "id": 113,
       "issuer_name": "NUCOR CORP",
-      "reporting_owner": "Laxton Stephen D",
-      "reporting_owner_cik": "0001916666",
-      "reporting_owner_position": "President and COO",
-      "transaction_date": "2026-11-03",
-      "transaction_shares": "5522",
-      "transaction_price": "130.71",
-      "transaction_type": "M",
-      "shares_after_transaction": "83388.9"
+      "reporting_owner": "QUERY KENNETH REX",
+      "reporting_owner_cik": "0001181114",
+      "reporting_owner_position": "Executive Vice President",
+      "transaction_date": "2026-12-21",
+      "transaction_shares": "4483",
+      "transaction_price": "263.23",
+      "transaction_type": "S",
+      "shares_after_transaction": "60202"
+    },
+    {
+      "id": 114,
+      "issuer_name": "NUCOR CORP",
+      "reporting_owner": "Batterbee Thomas J.",
+      "reporting_owner_cik": "0002069411",
+      "reporting_owner_position": "Executive Vice President",
+      "transaction_date": "2026-12-21",
+      "transaction_shares": "500",
+      "transaction_price": "0",
+      "transaction_type": "G",
+      "shares_after_transaction": "15637.87"
     }
   ]
 }
