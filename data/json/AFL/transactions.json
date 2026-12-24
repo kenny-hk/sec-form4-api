@@ -1,11 +1,23 @@
 {
   "ticker": "AFL",
-  "last_updated": "2026-12-23T15:41:48.798199",
+  "last_updated": "2026-12-24T15:34:50.208411",
   "retention_years": 3,
   "count": 6,
   "transactions": [
     {
-      "id": 305,
+      "id": 269,
+      "issuer_name": "AFLAC INC",
+      "reporting_owner": "Japan Post Holdings Co., Ltd.",
+      "reporting_owner_cik": "0001783464",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-12-21",
+      "transaction_shares": "10335",
+      "transaction_price": "113.88",
+      "transaction_type": "S",
+      "shares_after_transaction": "49751764"
+    },
+    {
+      "id": 265,
       "issuer_name": "AFLAC INC",
       "reporting_owner": "Japan Post Holdings Co., Ltd.",
       "reporting_owner_cik": "0001783464",
@@ -17,7 +29,7 @@
       "shares_after_transaction": "49762649"
     },
     {
-      "id": 306,
+      "id": 266,
       "issuer_name": "AFLAC INC",
       "reporting_owner": "Japan Post Holdings Co., Ltd.",
       "reporting_owner_cik": "0001783464",
@@ -29,7 +41,7 @@
       "shares_after_transaction": "49783799"
     },
     {
-      "id": 304,
+      "id": 264,
       "issuer_name": "AFLAC INC",
       "reporting_owner": "Lloyd Karole",
       "reporting_owner_cik": "0001694416",
@@ -41,7 +53,7 @@
       "shares_after_transaction": "45244"
     },
     {
-      "id": 309,
+      "id": 268,
       "issuer_name": "AFLAC INC",
       "reporting_owner": "Japan Post Holdings Co., Ltd.",
       "reporting_owner_cik": "0001783464",
@@ -53,7 +65,7 @@
       "shares_after_transaction": "49784899"
     },
     {
-      "id": 307,
+      "id": 267,
       "issuer_name": "AFLAC INC",
       "reporting_owner": "Japan Post Holdings Co., Ltd.",
       "reporting_owner_cik": "0001783464",
@@ -63,18 +75,6 @@
       "transaction_price": "111.67",
       "transaction_type": "S",
       "shares_after_transaction": "49799899"
-    },
-    {
-      "id": 308,
-      "issuer_name": "AFLAC INC",
-      "reporting_owner": "Japan Post Holdings Co., Ltd.",
-      "reporting_owner_cik": "0001783464",
-      "reporting_owner_position": null,
-      "transaction_date": "2026-12-14",
-      "transaction_shares": "2359",
-      "transaction_price": "111.34",
-      "transaction_type": "S",
-      "shares_after_transaction": "49814340"
     }
   ]
 }

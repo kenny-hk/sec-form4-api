@@ -1,11 +1,35 @@
 {
   "ticker": "ROIV",
-  "last_updated": "2026-12-23T15:41:48.798199",
+  "last_updated": "2026-12-24T15:34:50.208411",
   "retention_years": 3,
-  "count": 6,
+  "count": 5,
   "transactions": [
     {
-      "id": 244,
+      "id": 206,
+      "issuer_name": "Roivant Sciences Ltd.",
+      "reporting_owner": "Humes Jennifer",
+      "reporting_owner_cik": "0002058012",
+      "reporting_owner_position": "Chief Accounting Officer",
+      "transaction_date": "2026-12-21",
+      "transaction_shares": "3930",
+      "transaction_price": "41.70",
+      "transaction_type": "J",
+      "shares_after_transaction": "102489"
+    },
+    {
+      "id": 208,
+      "issuer_name": "Roivant Sciences Ltd.",
+      "reporting_owner": "Pulik Richard",
+      "reporting_owner_cik": "0001885841",
+      "reporting_owner_position": "CFO",
+      "transaction_date": "2026-12-21",
+      "transaction_shares": "2156",
+      "transaction_price": "41.70",
+      "transaction_type": "J",
+      "shares_after_transaction": "214067"
+    },
+    {
+      "id": 207,
       "issuer_name": "Roivant Sciences Ltd.",
       "reporting_owner": "QVT Financial LP",
       "reporting_owner_cik": "0001290162",
@@ -17,7 +41,7 @@
       "shares_after_transaction": "12467960"
     },
     {
-      "id": 245,
+      "id": 209,
       "issuer_name": "Roivant Sciences Ltd.",
       "reporting_owner": "Gold Daniel Allen",
       "reporting_owner_cik": "0001832142",
@@ -29,7 +53,7 @@
       "shares_after_transaction": "12467960"
     },
     {
-      "id": 247,
+      "id": 210,
       "issuer_name": "Roivant Sciences Ltd.",
       "reporting_owner": "MANCHESTER KEITH S",
       "reporting_owner_cik": "0001244828",
@@ -39,42 +63,6 @@
       "transaction_price": "41.68",
       "transaction_type": "S",
       "shares_after_transaction": "12467960"
-    },
-    {
-      "id": 242,
-      "issuer_name": "Roivant Sciences Ltd.",
-      "reporting_owner": "Torti Frank",
-      "reporting_owner_cik": "0001647805",
-      "reporting_owner_position": "President and Vant Chair",
-      "transaction_date": "2026-12-14",
-      "transaction_shares": "4422",
-      "transaction_price": "43.88",
-      "transaction_type": "J",
-      "shares_after_transaction": "12302528"
-    },
-    {
-      "id": 243,
-      "issuer_name": "Roivant Sciences Ltd.",
-      "reporting_owner": "Sukhatme Mayukh",
-      "reporting_owner_cik": "0001750050",
-      "reporting_owner_position": "President & CIO",
-      "transaction_date": "2026-12-14",
-      "transaction_shares": "281758",
-      "transaction_price": "43.88",
-      "transaction_type": "J",
-      "shares_after_transaction": "17230541"
-    },
-    {
-      "id": 246,
-      "issuer_name": "Roivant Sciences Ltd.",
-      "reporting_owner": "Gline Matthew",
-      "reporting_owner_cik": "0001750094",
-      "reporting_owner_position": "CEO",
-      "transaction_date": "2026-12-14",
-      "transaction_shares": "261351",
-      "transaction_price": "43.88",
-      "transaction_type": "J",
-      "shares_after_transaction": "14550442"
     }
   ]
 }

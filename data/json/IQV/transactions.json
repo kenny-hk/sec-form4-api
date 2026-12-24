@@ -1,20 +1,32 @@
 {
   "ticker": "IQV",
-  "last_updated": "2026-11-19T17:14:50.906702",
+  "last_updated": "2026-12-24T15:34:50.208411",
   "retention_years": 3,
-  "count": 1,
+  "count": 2,
   "transactions": [
     {
-      "id": 395,
+      "id": 453,
       "issuer_name": "IQVIA HOLDINGS INC.",
-      "reporting_owner": "Sherbet Eric",
-      "reporting_owner_cik": "0001679512",
+      "reporting_owner": "STAUB W RICHARD",
+      "reporting_owner_cik": "0001181162",
       "reporting_owner_position": "See Remarks",
-      "transaction_date": "2026-11-09",
-      "transaction_shares": "8436",
-      "transaction_price": "131.82",
-      "transaction_type": "M",
-      "shares_after_transaction": "29435"
+      "transaction_date": "2026-12-22",
+      "transaction_shares": "7228",
+      "transaction_price": "271.45",
+      "transaction_type": "S",
+      "shares_after_transaction": "6084"
+    },
+    {
+      "id": 454,
+      "issuer_name": "IQVIA HOLDINGS INC.",
+      "reporting_owner": "Grenfell Alistair",
+      "reporting_owner_cik": "0002104640",
+      "reporting_owner_position": "See Remarks",
+      "transaction_date": "2026-12-21",
+      "transaction_shares": "10000",
+      "transaction_price": "272.23",
+      "transaction_type": "S",
+      "shares_after_transaction": "14124"
     }
   ]
 }

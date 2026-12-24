@@ -2,20 +2,56 @@
   "ticker": "CRM",
   "year": 2026,
   "quarter": 4,
-  "last_updated": "2026-12-22T15:45:03.011292",
-  "count": 1,
+  "last_updated": "2026-12-24T15:34:50.208411",
+  "count": 4,
   "transactions": [
     {
-      "id": 441,
+      "id": 356,
+      "issuer_name": "Salesforce, Inc.",
+      "reporting_owner": "Harris Parker",
+      "reporting_owner_cik": "0001294774",
+      "reporting_owner_position": "Co-Founder",
+      "transaction_date": "2026-12-22",
+      "transaction_shares": "1269",
+      "transaction_price": "0",
+      "transaction_type": "M",
+      "shares_after_transaction": "166736"
+    },
+    {
+      "id": 357,
+      "issuer_name": "Salesforce, Inc.",
+      "reporting_owner": "Washington Robin L",
+      "reporting_owner_cik": "0001327145",
+      "reporting_owner_position": "President and COFO",
+      "transaction_date": "2026-12-22",
+      "transaction_shares": "1831",
+      "transaction_price": "0",
+      "transaction_type": "M",
+      "shares_after_transaction": "51581"
+    },
+    {
+      "id": 358,
+      "issuer_name": "Salesforce, Inc.",
+      "reporting_owner": "Milano Miguel",
+      "reporting_owner_cik": "0001988208",
+      "reporting_owner_position": "President and COO",
+      "transaction_date": "2026-12-22",
+      "transaction_shares": "1526",
+      "transaction_price": "0",
+      "transaction_type": "M",
+      "shares_after_transaction": "36272"
+    },
+    {
+      "id": 359,
       "issuer_name": "Salesforce, Inc.",
       "reporting_owner": "Niles Sabastian",
       "reporting_owner_cik": "0001988207",
       "reporting_owner_position": "President and CLO",
-      "transaction_date": "2026-12-14",
-      "transaction_shares": "372",
-      "transaction_price": "166.27",
-      "transaction_type": "S",
-      "shares_after_transaction": "19442"
+      "transaction_date": "2026-12-22",
+      "transaction_shares": "1015",
+      "transaction_price": "0",
+      "transaction_type": "M",
+      "shares_after_transaction": "20457"
     }
   ]
 }

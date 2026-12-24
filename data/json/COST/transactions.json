@@ -1,11 +1,23 @@
 {
   "ticker": "COST",
-  "last_updated": "2026-12-23T15:41:48.798199",
+  "last_updated": "2026-12-24T15:34:50.208411",
   "retention_years": 3,
-  "count": 4,
+  "count": 2,
   "transactions": [
     {
-      "id": 668,
+      "id": 561,
+      "issuer_name": "COSTCO WHOLESALE CORP /NEW",
+      "reporting_owner": "Rubanenko Yoram",
+      "reporting_owner_cik": "0001886447",
+      "reporting_owner_position": "Executive Vice President",
+      "transaction_date": "2026-12-22",
+      "transaction_shares": "2473.087",
+      "transaction_price": "1043.20",
+      "transaction_type": "S",
+      "shares_after_transaction": "8207.08"
+    },
+    {
+      "id": 562,
       "issuer_name": "COSTCO WHOLESALE CORP /NEW",
       "reporting_owner": "POLIT JAVIER",
       "reporting_owner_cik": "0001852700",
@@ -15,42 +27,6 @@
       "transaction_price": "1021.28",
       "transaction_type": "S",
       "shares_after_transaction": "11441.345"
-    },
-    {
-      "id": 666,
-      "issuer_name": "COSTCO WHOLESALE CORP /NEW",
-      "reporting_owner": "MILLERCHIP GARY",
-      "reporting_owner_cik": "0001771770",
-      "reporting_owner_position": "Executive Vice President",
-      "transaction_date": "2026-12-14",
-      "transaction_shares": "1981.709",
-      "transaction_price": "1037.535",
-      "transaction_type": "S",
-      "shares_after_transaction": "18310.175"
-    },
-    {
-      "id": 667,
-      "issuer_name": "COSTCO WHOLESALE CORP /NEW",
-      "reporting_owner": "Riel Pierre",
-      "reporting_owner_cik": "0001916969",
-      "reporting_owner_position": "Executive Vice President",
-      "transaction_date": "2026-12-14",
-      "transaction_shares": "3833",
-      "transaction_price": "1036.95",
-      "transaction_type": "S",
-      "shares_after_transaction": "10413.225"
-    },
-    {
-      "id": 669,
-      "issuer_name": "COSTCO WHOLESALE CORP /NEW",
-      "reporting_owner": "Barbre Tiffany Marie",
-      "reporting_owner_cik": "0002076006",
-      "reporting_owner_position": null,
-      "transaction_date": "2026-12-14",
-      "transaction_shares": "1201.69",
-      "transaction_price": "1034.5805",
-      "transaction_type": "S",
-      "shares_after_transaction": "5516.54"
     }
   ]
 }

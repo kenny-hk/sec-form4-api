@@ -2,11 +2,23 @@
   "ticker": "HSY",
   "year": 2026,
   "quarter": 4,
-  "last_updated": "2026-12-23T15:41:48.798199",
-  "count": 6,
+  "last_updated": "2026-12-24T15:34:50.208411",
+  "count": 5,
   "transactions": [
     {
-      "id": 459,
+      "id": 403,
+      "issuer_name": "HERSHEY CO",
+      "reporting_owner": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
+      "reporting_owner_cik": "0000938543",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-12-21",
+      "transaction_shares": "20",
+      "transaction_price": "165.9700",
+      "transaction_type": "S",
+      "shares_after_transaction": "2126099"
+    },
+    {
+      "id": 404,
       "issuer_name": "HERSHEY CO",
       "reporting_owner": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
       "reporting_owner_cik": "0000938543",
@@ -18,7 +30,7 @@
       "shares_after_transaction": "2146019"
     },
     {
-      "id": 456,
+      "id": 400,
       "issuer_name": "HERSHEY CO",
       "reporting_owner": "Brandt Christopher W",
       "reporting_owner_cik": "0001675463",
@@ -30,7 +42,7 @@
       "shares_after_transaction": "1677.95"
     },
     {
-      "id": 457,
+      "id": 401,
       "issuer_name": "HERSHEY CO",
       "reporting_owner": "Nalebuff Barry James",
       "reporting_owner_cik": "0002068557",
@@ -42,7 +54,7 @@
       "shares_after_transaction": "2612.612"
     },
     {
-      "id": 458,
+      "id": 402,
       "issuer_name": "HERSHEY CO",
       "reporting_owner": "Curoe Timothy William",
       "reporting_owner_cik": "0002068682",
@@ -52,30 +64,6 @@
       "transaction_price": "173.42",
       "transaction_type": "A",
       "shares_after_transaction": "2707.125"
-    },
-    {
-      "id": 455,
-      "issuer_name": "HERSHEY CO",
-      "reporting_owner": "Hulays David",
-      "reporting_owner_cik": "0002154382",
-      "reporting_owner_position": "Chief Financial Officer",
-      "transaction_date": "2026-12-14",
-      "transaction_shares": "1631",
-      "transaction_price": "178.29",
-      "transaction_type": "F",
-      "shares_after_transaction": "22343"
-    },
-    {
-      "id": 460,
-      "issuer_name": "HERSHEY CO",
-      "reporting_owner": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
-      "reporting_owner_cik": "0000938543",
-      "reporting_owner_position": null,
-      "transaction_date": "2026-12-14",
-      "transaction_shares": "192",
-      "transaction_price": "176.8924",
-      "transaction_type": "S",
-      "shares_after_transaction": "2175927"
     }
   ]
 }
