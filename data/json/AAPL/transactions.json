@@ -1,11 +1,11 @@
 {
   "ticker": "AAPL",
-  "last_updated": "2026-12-24T15:34:50.208411",
+  "last_updated": "2026-12-25T15:35:04.760916",
   "retention_years": 3,
-  "count": 3,
+  "count": 1,
   "transactions": [
     {
-      "id": 556,
+      "id": 344,
       "issuer_name": "Apple Inc.",
       "reporting_owner": "Newstead Jennifer",
       "reporting_owner_cik": "0001780525",
@@ -15,30 +15,6 @@
       "transaction_price": "345.04",
       "transaction_type": "S",
       "shares_after_transaction": "27016"
-    },
-    {
-      "id": 554,
-      "issuer_name": "Apple Inc.",
-      "reporting_owner": "Borders Ben",
-      "reporting_owner_cik": "0002100523",
-      "reporting_owner_position": "Principal Accounting Officer",
-      "transaction_date": "2026-12-15",
-      "transaction_shares": "239",
-      "transaction_price": null,
-      "transaction_type": "M",
-      "shares_after_transaction": "38527"
-    },
-    {
-      "id": 555,
-      "issuer_name": "Apple Inc.",
-      "reporting_owner": "Newstead Jennifer",
-      "reporting_owner_cik": "0001780525",
-      "reporting_owner_position": "SVP, GC and Government Affairs",
-      "transaction_date": "2026-12-15",
-      "transaction_shares": "2398",
-      "transaction_price": "332.42",
-      "transaction_type": "S",
-      "shares_after_transaction": "15608"
     }
   ]
 }
