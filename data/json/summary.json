@@ -1,6 +1,17 @@
 {
-  "last_updated": "2026-12-27T15:12:45.836757",
+  "last_updated": "2026-12-28T18:48:20.512362",
   "large_transactions": [
+    {
+      "ticker": "MS",
+      "company": "MORGAN STANLEY",
+      "insider": "MITSUBISHI UFJ FINANCIAL GROUP INC",
+      "position": null,
+      "date": "2026-12-22",
+      "shares": "2896417",
+      "price": "170.8837",
+      "type": "D",
+      "value": 494950453.7029
+    },
     {
       "ticker": "ROIV",
       "company": "Roivant Sciences Ltd.",
@@ -15,7 +26,7 @@
     {
       "ticker": "ROIV",
       "company": "Roivant Sciences Ltd.",
-      "insider": "MANCHESTER KEITH S",
+      "insider": "Gold Daniel Allen",
       "position": null,
       "date": "2026-12-18",
       "shares": "1000000",
@@ -26,7 +37,7 @@
     {
       "ticker": "ROIV",
       "company": "Roivant Sciences Ltd.",
-      "insider": "Gold Daniel Allen",
+      "insider": "MANCHESTER KEITH S",
       "position": null,
       "date": "2026-12-18",
       "shares": "1000000",
@@ -165,6 +176,17 @@
       "price": "328.26",
       "type": "F",
       "value": 5087373.4799999995
+    },
+    {
+      "ticker": "NUE",
+      "company": "NUCOR CORP",
+      "insider": "Topalian Leon J",
+      "position": "Chair and CEO",
+      "date": "2026-12-23",
+      "shares": "15246",
+      "price": "274.85",
+      "type": "S",
+      "value": 4190363.1000000006
     },
     {
       "ticker": "P",
@@ -475,6 +497,17 @@
       "value": 1312808.52
     },
     {
+      "ticker": "AFL",
+      "company": "AFLAC INC",
+      "insider": "Japan Post Holdings Co., Ltd.",
+      "position": null,
+      "date": "2026-12-22",
+      "shares": "11000",
+      "price": "115.01",
+      "type": "S",
+      "value": 1265110.0
+    },
+    {
       "ticker": "DE",
       "company": "DEERE & CO",
       "insider": "Reed Cory J",
@@ -618,6 +651,17 @@
       "value": 800032.0000000001
     },
     {
+      "ticker": "CASY",
+      "company": "CASEYS GENERAL STORES INC",
+      "insider": "SCHMELING JUDY",
+      "position": null,
+      "date": "2026-12-23",
+      "shares": "1000",
+      "price": "790.91",
+      "type": "S",
+      "value": 790910.0
+    },
+    {
       "ticker": "VMRK",
       "company": "VIVMARK RESIDENTIAL",
       "insider": "NEITHERCUT DAVID J",
@@ -671,6 +715,17 @@
       "price": "725.00",
       "type": "S",
       "value": 606825.0
+    },
+    {
+      "ticker": "DRI",
+      "company": "DARDEN RESTAURANTS INC",
+      "insider": "Madonna John W.",
+      "position": "SVP, Corporate Controller",
+      "date": "2026-12-22",
+      "shares": "4455.0000",
+      "price": "124.2400",
+      "type": "M",
+      "value": 553489.2
     },
     {
       "ticker": "VRSN",
@@ -825,6 +880,17 @@
       "price": "70.68",
       "type": "M",
       "value": 319332.24000000005
+    },
+    {
+      "ticker": "DRI",
+      "company": "DARDEN RESTAURANTS INC",
+      "insider": "Williamson Laura B",
+      "position": "President, LongHorn Steakhouse",
+      "date": "2026-12-22",
+      "shares": "2545.0000",
+      "price": "124.2400",
+      "type": "M",
+      "value": 316190.8
     },
     {
       "ticker": "AVGO",
@@ -1034,50 +1100,74 @@
       "price": "70",
       "type": "S",
       "value": 84980.0
-    },
+    }
+  ],
+  "recent_transactions": [
     {
-      "ticker": "CIEN",
-      "company": "CIENA CORP",
-      "insider": "Graff Marc D.",
-      "position": "EVP & Chief Financial Officer",
-      "date": "2026-12-20",
-      "shares": "285.57",
-      "price": "293.31",
-      "type": "F",
-      "value": 83760.5367
-    },
-    {
-      "ticker": "AFL",
-      "company": "AFLAC INC",
-      "insider": "Japan Post Holdings Co., Ltd.",
+      "ticker": "CASY",
+      "company": "CASEYS GENERAL STORES INC",
+      "insider": "SCHMELING JUDY",
       "position": null,
-      "date": "2026-12-17",
-      "shares": "700",
-      "price": "112.73",
+      "date": "2026-12-23",
+      "shares": "1000",
+      "price": "790.91",
       "type": "S",
-      "value": 78911.0
+      "value": 790910.0
     },
     {
-      "ticker": "WTW",
-      "company": "WILLIS TOWERS WATSON PLC",
-      "insider": "Hess Carl Aaron",
-      "position": "Chief Executive Officer",
+      "ticker": "NUE",
+      "company": "NUCOR CORP",
+      "insider": "Topalian Leon J",
+      "position": "Chair and CEO",
+      "date": "2026-12-23",
+      "shares": "15246",
+      "price": "274.85",
+      "type": "S",
+      "value": 4190363.1000000006
+    },
+    {
+      "ticker": "TROW",
+      "company": "PRICE T ROWE GROUP INC",
+      "insider": "Jackson Stephon A.",
+      "position": "Vice President",
       "date": "2026-12-22",
-      "shares": "224.49",
-      "price": "348.54",
-      "type": "F",
-      "value": 78243.7446
+      "shares": "1064.00",
+      "price": "0.00",
+      "type": "G",
+      "value": 0.0
     },
     {
-      "ticker": "NDSN",
-      "company": "NORDSON CORP",
-      "insider": "Kelley Joseph P",
+      "ticker": "COST",
+      "company": "COSTCO WHOLESALE CORP /NEW",
+      "insider": "Rubanenko Yoram",
       "position": "Executive Vice President",
-      "date": "2026-12-18",
-      "shares": "204",
-      "price": "324.57",
-      "type": "F",
-      "value": 66212.28
+      "date": "2026-12-22",
+      "shares": "2473.087",
+      "price": "1043.20",
+      "type": "S",
+      "value": 2579924.3584000003
+    },
+    {
+      "ticker": "MKC",
+      "company": "MCCORMICK & CO INC",
+      "insider": "Foley Brendan M",
+      "position": "Chairman, President & CEO",
+      "date": "2026-12-22",
+      "shares": "2568",
+      "price": "0",
+      "type": "M",
+      "value": 0.0
+    },
+    {
+      "ticker": "AAPL",
+      "company": "Apple Inc.",
+      "insider": "Newstead Jennifer",
+      "position": "SVP, GC and Government Affairs",
+      "date": "2026-12-22",
+      "shares": "2480",
+      "price": "345.04",
+      "type": "S",
+      "value": 855699.2000000001
     },
     {
       "ticker": "DELL",
@@ -1091,18 +1181,104 @@
       "value": 62965.08
     },
     {
-      "ticker": "NDSN",
-      "company": "NORDSON CORP",
-      "insider": "Hopgood Daniel Roy",
-      "position": "EVP, CFO",
-      "date": "2026-12-18",
-      "shares": "175",
-      "price": "324.57",
-      "type": "F",
-      "value": 56799.75
-    }
-  ],
-  "recent_transactions": [
+      "ticker": "CDW",
+      "company": "CDW Corp",
+      "insider": "CLARIZIO LYNDA M",
+      "position": null,
+      "date": "2026-12-22",
+      "shares": "270",
+      "price": "0",
+      "type": "G",
+      "value": 0.0
+    },
+    {
+      "ticker": "NONE",
+      "company": "Blackstone Private Real Estate Credit & Income Fund",
+      "insider": "Blackstone Holdings IV L.P.",
+      "position": null,
+      "date": "2026-12-22",
+      "shares": "95529.232",
+      "price": "26.17",
+      "type": "P",
+      "value": 2500000.0014400003
+    },
+    {
+      "ticker": "DRI",
+      "company": "DARDEN RESTAURANTS INC",
+      "insider": "Williamson Laura B",
+      "position": "President, LongHorn Steakhouse",
+      "date": "2026-12-22",
+      "shares": "2545.0000",
+      "price": "124.2400",
+      "type": "M",
+      "value": 316190.8
+    },
+    {
+      "ticker": "DRI",
+      "company": "DARDEN RESTAURANTS INC",
+      "insider": "Wilkerson John W.",
+      "position": "President, Olive Garden",
+      "date": "2026-12-22",
+      "shares": "1000.0000",
+      "price": "0.0000",
+      "type": "G",
+      "value": 0.0
+    },
+    {
+      "ticker": "DRI",
+      "company": "DARDEN RESTAURANTS INC",
+      "insider": "Milanes Douglas J.",
+      "position": "SVP, Chief Supply Chain Ofcr",
+      "date": "2026-12-22",
+      "shares": "216.0000",
+      "price": "243.7700",
+      "type": "S",
+      "value": 52654.32
+    },
+    {
+      "ticker": "DRI",
+      "company": "DARDEN RESTAURANTS INC",
+      "insider": "Madonna John W.",
+      "position": "SVP, Corporate Controller",
+      "date": "2026-12-22",
+      "shares": "4455.0000",
+      "price": "124.2400",
+      "type": "M",
+      "value": 553489.2
+    },
+    {
+      "ticker": "IQV",
+      "company": "IQVIA HOLDINGS INC.",
+      "insider": "STAUB W RICHARD",
+      "position": "See Remarks",
+      "date": "2026-12-22",
+      "shares": "7228",
+      "price": "271.45",
+      "type": "S",
+      "value": 1962040.5999999999
+    },
+    {
+      "ticker": "WSM",
+      "company": "WILLIAMS SONOMA INC",
+      "insider": "Finucane Anne A.",
+      "position": null,
+      "date": "2026-12-22",
+      "shares": "2500",
+      "price": "0",
+      "type": "G",
+      "value": 0.0
+    },
+    {
+      "ticker": "SNPS",
+      "company": "SYNOPSYS INC",
+      "insider": "DE GEUS AART",
+      "position": "EXECUTIVE CHAIR",
+      "date": "2026-12-22",
+      "shares": "22000",
+      "price": "0.0",
+      "type": "G",
+      "value": 0.0
+    },
     {
       "ticker": "CRM",
       "company": "Salesforce, Inc.",
@@ -1128,17 +1304,6 @@
     {
       "ticker": "CRM",
       "company": "Salesforce, Inc.",
-      "insider": "Harris Parker",
-      "position": "Co-Founder",
-      "date": "2026-12-22",
-      "shares": "1269",
-      "price": "0",
-      "type": "M",
-      "value": 0.0
-    },
-    {
-      "ticker": "CRM",
-      "company": "Salesforce, Inc.",
       "insider": "Washington Robin L",
       "position": "President and COFO",
       "date": "2026-12-22",
@@ -1148,103 +1313,15 @@
       "value": 0.0
     },
     {
-      "ticker": "HAS",
-      "company": "HASBRO, INC.",
-      "insider": "GOETTER GINA M",
-      "position": "EVP & CFO",
+      "ticker": "CRM",
+      "company": "Salesforce, Inc.",
+      "insider": "Harris Parker",
+      "position": "Co-Founder",
       "date": "2026-12-22",
-      "shares": "2839",
-      "price": "106.33",
-      "type": "S",
-      "value": 301870.87
-    },
-    {
-      "ticker": "MKC",
-      "company": "MCCORMICK & CO INC",
-      "insider": "Foley Brendan M",
-      "position": "Chairman, President & CEO",
-      "date": "2026-12-22",
-      "shares": "2568",
+      "shares": "1269",
       "price": "0",
       "type": "M",
       "value": 0.0
-    },
-    {
-      "ticker": "IQV",
-      "company": "IQVIA HOLDINGS INC.",
-      "insider": "STAUB W RICHARD",
-      "position": "See Remarks",
-      "date": "2026-12-22",
-      "shares": "7228",
-      "price": "271.45",
-      "type": "S",
-      "value": 1962040.5999999999
-    },
-    {
-      "ticker": "AAPL",
-      "company": "Apple Inc.",
-      "insider": "Newstead Jennifer",
-      "position": "SVP, GC and Government Affairs",
-      "date": "2026-12-22",
-      "shares": "2480",
-      "price": "345.04",
-      "type": "S",
-      "value": 855699.2000000001
-    },
-    {
-      "ticker": "WSM",
-      "company": "WILLIAMS SONOMA INC",
-      "insider": "Finucane Anne A.",
-      "position": null,
-      "date": "2026-12-22",
-      "shares": "2500",
-      "price": "0",
-      "type": "G",
-      "value": 0.0
-    },
-    {
-      "ticker": "SNPS",
-      "company": "SYNOPSYS INC",
-      "insider": "DE GEUS AART",
-      "position": "EXECUTIVE CHAIR",
-      "date": "2026-12-22",
-      "shares": "22000",
-      "price": "0.0",
-      "type": "G",
-      "value": 0.0
-    },
-    {
-      "ticker": "NONE",
-      "company": "Blackstone Private Real Estate Credit & Income Fund",
-      "insider": "Blackstone Holdings IV L.P.",
-      "position": null,
-      "date": "2026-12-22",
-      "shares": "95529.232",
-      "price": "26.17",
-      "type": "P",
-      "value": 2500000.0014400003
-    },
-    {
-      "ticker": "CDW",
-      "company": "CDW Corp",
-      "insider": "CLARIZIO LYNDA M",
-      "position": null,
-      "date": "2026-12-22",
-      "shares": "270",
-      "price": "0",
-      "type": "G",
-      "value": 0.0
-    },
-    {
-      "ticker": "ECL",
-      "company": "ECOLAB INC.",
-      "insider": "Vautrinot Suzanne M",
-      "position": null,
-      "date": "2026-12-22",
-      "shares": "1800",
-      "price": "144.015",
-      "type": "M",
-      "value": 259226.99999999997
     },
     {
       "ticker": "OKTA",
@@ -1256,61 +1333,6 @@
       "price": "219.6326",
       "type": "S",
       "value": 393581.6192
-    },
-    {
-      "ticker": "VRSN",
-      "company": "VERISIGN INC/CA",
-      "insider": "BIDZOS D JAMES",
-      "position": "Exec. Chairman, Pres, & CEO",
-      "date": "2026-12-22",
-      "shares": "1600",
-      "price": "334.2883",
-      "type": "S",
-      "value": 534861.28
-    },
-    {
-      "ticker": "INTU",
-      "company": "INTUIT INC.",
-      "insider": "Hotz Lauren D",
-      "position": "SVP, Chief Accounting Officer",
-      "date": "2026-12-22",
-      "shares": "1628",
-      "price": "276.1573",
-      "type": "S",
-      "value": 449584.08440000005
-    },
-    {
-      "ticker": "DELL",
-      "company": "Dell Technologies Inc.",
-      "insider": "Radakovich Lynn Vojvodich",
-      "position": null,
-      "date": "2026-12-22",
-      "shares": "2022",
-      "price": "31.14",
-      "type": "M",
-      "value": 62965.08
-    },
-    {
-      "ticker": "EBAY",
-      "company": "EBAY INC",
-      "insider": "IANNONE JAMIE",
-      "position": "President and CEO",
-      "date": "2026-12-22",
-      "shares": "10943",
-      "price": "100.47",
-      "type": "S",
-      "value": 1099443.21
-    },
-    {
-      "ticker": "COST",
-      "company": "COSTCO WHOLESALE CORP /NEW",
-      "insider": "Rubanenko Yoram",
-      "position": "Executive Vice President",
-      "date": "2026-12-22",
-      "shares": "2473.087",
-      "price": "1043.20",
-      "type": "S",
-      "value": 2579924.3584000003
     },
     {
       "ticker": "GILD",
@@ -1333,6 +1355,28 @@
       "price": "354",
       "type": "S",
       "value": 531000.0
+    },
+    {
+      "ticker": "AFL",
+      "company": "AFLAC INC",
+      "insider": "Japan Post Holdings Co., Ltd.",
+      "position": null,
+      "date": "2026-12-22",
+      "shares": "11000",
+      "price": "115.01",
+      "type": "S",
+      "value": 1265110.0
+    },
+    {
+      "ticker": "HAS",
+      "company": "HASBRO, INC.",
+      "insider": "GOETTER GINA M",
+      "position": "EVP & CFO",
+      "date": "2026-12-22",
+      "shares": "2839",
+      "price": "106.33",
+      "type": "S",
+      "value": 301870.87
     },
     {
       "ticker": "WTW",
@@ -1390,6 +1434,17 @@
       "value": 78243.7446
     },
     {
+      "ticker": "MS",
+      "company": "MORGAN STANLEY",
+      "insider": "MITSUBISHI UFJ FINANCIAL GROUP INC",
+      "position": null,
+      "date": "2026-12-22",
+      "shares": "2896417",
+      "price": "170.8837",
+      "type": "D",
+      "value": 494950453.7029
+    },
+    {
       "ticker": "WDAY",
       "company": "Workday, Inc.",
       "insider": "DUFFIELD DAVID A",
@@ -1398,6 +1453,138 @@
       "shares": "107500",
       "price": "0",
       "type": "C",
+      "value": 0.0
+    },
+    {
+      "ticker": "EBAY",
+      "company": "EBAY INC",
+      "insider": "IANNONE JAMIE",
+      "position": "President and CEO",
+      "date": "2026-12-22",
+      "shares": "10943",
+      "price": "100.47",
+      "type": "S",
+      "value": 1099443.21
+    },
+    {
+      "ticker": "INTU",
+      "company": "INTUIT INC.",
+      "insider": "Hotz Lauren D",
+      "position": "SVP, Chief Accounting Officer",
+      "date": "2026-12-22",
+      "shares": "1628",
+      "price": "276.1573",
+      "type": "S",
+      "value": 449584.08440000005
+    },
+    {
+      "ticker": "VRSN",
+      "company": "VERISIGN INC/CA",
+      "insider": "BIDZOS D JAMES",
+      "position": "Exec. Chairman, Pres, & CEO",
+      "date": "2026-12-22",
+      "shares": "1600",
+      "price": "334.2883",
+      "type": "S",
+      "value": 534861.28
+    },
+    {
+      "ticker": "ECL",
+      "company": "ECOLAB INC.",
+      "insider": "Vautrinot Suzanne M",
+      "position": null,
+      "date": "2026-12-22",
+      "shares": "1800",
+      "price": "144.015",
+      "type": "M",
+      "value": 259226.99999999997
+    },
+    {
+      "ticker": "DE",
+      "company": "DEERE & CO",
+      "insider": "Reed Cory J",
+      "position": "Pres, Life Sol Cust Sup & S.M.",
+      "date": "2026-12-21",
+      "shares": "7280",
+      "price": "169.70",
+      "type": "M",
+      "value": 1235416.0
+    },
+    {
+      "ticker": "VMRK",
+      "company": "VIVMARK RESIDENTIAL",
+      "insider": "NEITHERCUT DAVID J",
+      "position": null,
+      "date": "2026-12-21",
+      "shares": "12407",
+      "price": "60.76",
+      "type": "M",
+      "value": 753849.32
+    },
+    {
+      "ticker": "ANET",
+      "company": "Arista Networks, Inc.",
+      "insider": "Nightingale Todd",
+      "position": "President and COO",
+      "date": "2026-12-21",
+      "shares": "1250",
+      "price": "230.0",
+      "type": "S",
+      "value": 287500.0
+    },
+    {
+      "ticker": "ANET",
+      "company": "Arista Networks, Inc.",
+      "insider": "Duda Kenneth",
+      "position": "President and CTO",
+      "date": "2026-12-21",
+      "shares": "17333",
+      "price": "14.1463",
+      "type": "M",
+      "value": 245197.8179
+    },
+    {
+      "ticker": "CRL",
+      "company": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",
+      "insider": "Andrews Nancy C",
+      "position": null,
+      "date": "2026-12-21",
+      "shares": "211",
+      "price": "164.24",
+      "type": "M",
+      "value": 34654.64
+    },
+    {
+      "ticker": "META",
+      "company": "Meta Platforms, Inc.",
+      "insider": "Olivan Javier",
+      "position": "Chief Operating Officer",
+      "date": "2026-12-21",
+      "shares": "837",
+      "price": "725.00",
+      "type": "S",
+      "value": 606825.0
+    },
+    {
+      "ticker": "AXON",
+      "company": "AXON ENTERPRISE, INC.",
+      "insider": "Fields Isaiah",
+      "position": "Chief Legal Officer",
+      "date": "2026-12-21",
+      "shares": "1017",
+      "price": "450",
+      "type": "S",
+      "value": 457650.0
+    },
+    {
+      "ticker": "SO",
+      "company": "SOUTHERN CO",
+      "insider": "Kerr, II James Y",
+      "position": "Chairman, President & CEO, GAS",
+      "date": "2026-12-21",
+      "shares": "13165",
+      "price": "0",
+      "type": "G",
       "value": 0.0
     },
     {
@@ -1421,127 +1608,6 @@
       "price": "90.31",
       "type": "A",
       "value": 1499.9587900000001
-    },
-    {
-      "ticker": "STX",
-      "company": "Seagate Technology Holdings plc",
-      "insider": "Morris John Christopher",
-      "position": "EVP & CTO",
-      "date": "2026-12-21",
-      "shares": "915",
-      "price": "158.40",
-      "type": "M",
-      "value": 144936.0
-    },
-    {
-      "ticker": "ROIV",
-      "company": "Roivant Sciences Ltd.",
-      "insider": "Humes Jennifer",
-      "position": "Chief Accounting Officer",
-      "date": "2026-12-21",
-      "shares": "3930",
-      "price": "41.70",
-      "type": "J",
-      "value": 163881.0
-    },
-    {
-      "ticker": "ROIV",
-      "company": "Roivant Sciences Ltd.",
-      "insider": "Pulik Richard",
-      "position": "CFO",
-      "date": "2026-12-21",
-      "shares": "2156",
-      "price": "41.70",
-      "type": "J",
-      "value": 89905.20000000001
-    },
-    {
-      "ticker": "NVR",
-      "company": "NVR INC",
-      "insider": "ANDREWS CHARLES ELLIOTT",
-      "position": null,
-      "date": "2026-12-21",
-      "shares": "70",
-      "price": "0",
-      "type": "G",
-      "value": 0.0
-    },
-    {
-      "ticker": "MU",
-      "company": "MICRON TECHNOLOGY INC",
-      "insider": "Wright MaryAnn",
-      "position": null,
-      "date": "2026-12-21",
-      "shares": "2000.00",
-      "price": "798.96",
-      "type": "S",
-      "value": 1597920.0
-    },
-    {
-      "ticker": "APP",
-      "company": "AppLovin Corp",
-      "insider": "WEBB MAYNARD G JR",
-      "position": null,
-      "date": "2026-12-21",
-      "shares": "13767.00",
-      "price": "500.29",
-      "type": "S",
-      "value": 6887492.430000001
-    },
-    {
-      "ticker": "VMRK",
-      "company": "VIVMARK RESIDENTIAL",
-      "insider": "NEITHERCUT DAVID J",
-      "position": null,
-      "date": "2026-12-21",
-      "shares": "12407",
-      "price": "60.76",
-      "type": "M",
-      "value": 753849.32
-    },
-    {
-      "ticker": "PGR",
-      "company": "PROGRESSIVE CORP/OH/",
-      "insider": "Broz Steven",
-      "position": "Chief Information Officer",
-      "date": "2026-12-21",
-      "shares": "1227",
-      "price": "226.39",
-      "type": "S",
-      "value": 277780.52999999997
-    },
-    {
-      "ticker": "CRL",
-      "company": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",
-      "insider": "Andrews Nancy C",
-      "position": null,
-      "date": "2026-12-21",
-      "shares": "211",
-      "price": "164.24",
-      "type": "M",
-      "value": 34654.64
-    },
-    {
-      "ticker": "ANET",
-      "company": "Arista Networks, Inc.",
-      "insider": "Duda Kenneth",
-      "position": "President and CTO",
-      "date": "2026-12-21",
-      "shares": "17333",
-      "price": "14.1463",
-      "type": "M",
-      "value": 245197.8179
-    },
-    {
-      "ticker": "ANET",
-      "company": "Arista Networks, Inc.",
-      "insider": "Nightingale Todd",
-      "position": "President and COO",
-      "date": "2026-12-21",
-      "shares": "1250",
-      "price": "230.0",
-      "type": "S",
-      "value": 287500.0
     },
     {
       "ticker": "IQV",
@@ -1579,17 +1645,6 @@
     {
       "ticker": "AVGO",
       "company": "Broadcom Inc.",
-      "insider": "TAN HOCK E",
-      "position": "President and CEO",
-      "date": "2026-12-21",
-      "shares": "18836",
-      "price": "395.965",
-      "type": "S",
-      "value": 7458396.739999999
-    },
-    {
-      "ticker": "AVGO",
-      "company": "Broadcom Inc.",
       "insider": "Kawwas Charlie B",
       "position": "President, SSG",
       "date": "2026-12-21",
@@ -1597,61 +1652,6 @@
       "price": "395.6112",
       "type": "S",
       "value": 3635666.928
-    },
-    {
-      "ticker": "PTC",
-      "company": "PTC INC.",
-      "insider": "Barua Neil",
-      "position": "President and CEO",
-      "date": "2026-12-21",
-      "shares": "45470",
-      "price": "0",
-      "type": "M",
-      "value": 0.0
-    },
-    {
-      "ticker": "PTC",
-      "company": "PTC INC.",
-      "insider": "STEVENSON JON",
-      "position": "EVP, Chief Product Officer",
-      "date": "2026-12-21",
-      "shares": "23428",
-      "price": "0",
-      "type": "M",
-      "value": 0.0
-    },
-    {
-      "ticker": "PTC",
-      "company": "PTC INC.",
-      "insider": "Dahdah Robert",
-      "position": "EVP, Chief Revenue Officer",
-      "date": "2026-12-21",
-      "shares": "3882",
-      "price": "0",
-      "type": "M",
-      "value": 0.0
-    },
-    {
-      "ticker": "PTC",
-      "company": "PTC INC.",
-      "insider": "DiRico Jennifer Leigh",
-      "position": "EVP, Chief Financial Officer",
-      "date": "2026-12-21",
-      "shares": "5262",
-      "price": "0",
-      "type": "M",
-      "value": 0.0
-    },
-    {
-      "ticker": "CSCO",
-      "company": "CISCO SYSTEMS, INC.",
-      "insider": "GARRETT MARK",
-      "position": null,
-      "date": "2026-12-21",
-      "shares": "2279",
-      "price": "0",
-      "type": "G",
-      "value": 0.0
     }
   ]
 }
