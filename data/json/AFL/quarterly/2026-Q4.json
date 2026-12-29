@@ -2,11 +2,35 @@
   "ticker": "AFL",
   "year": 2026,
   "quarter": 4,
-  "last_updated": "2026-12-28T18:48:20.093994",
-  "count": 4,
+  "last_updated": "2026-12-29T16:20:18.141811",
+  "count": 5,
   "transactions": [
     {
-      "id": 120,
+      "id": 70,
+      "issuer_name": "AFLAC INC",
+      "reporting_owner": "Japan Post Holdings Co., Ltd.",
+      "reporting_owner_cik": "0001783464",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-12-24",
+      "transaction_shares": "10100",
+      "transaction_price": "116.24",
+      "transaction_type": "S",
+      "shares_after_transaction": "49720384"
+    },
+    {
+      "id": 72,
+      "issuer_name": "AFLAC INC",
+      "reporting_owner": "Japan Post Holdings Co., Ltd.",
+      "reporting_owner_cik": "0001783464",
+      "reporting_owner_position": null,
+      "transaction_date": "2026-12-23",
+      "transaction_shares": "10280",
+      "transaction_price": "115.24",
+      "transaction_type": "S",
+      "shares_after_transaction": "49730484"
+    },
+    {
+      "id": 74,
       "issuer_name": "AFLAC INC",
       "reporting_owner": "Japan Post Holdings Co., Ltd.",
       "reporting_owner_cik": "0001783464",
@@ -18,7 +42,7 @@
       "shares_after_transaction": "49740764"
     },
     {
-      "id": 119,
+      "id": 73,
       "issuer_name": "AFLAC INC",
       "reporting_owner": "Japan Post Holdings Co., Ltd.",
       "reporting_owner_cik": "0001783464",
@@ -30,7 +54,7 @@
       "shares_after_transaction": "49751764"
     },
     {
-      "id": 117,
+      "id": 71,
       "issuer_name": "AFLAC INC",
       "reporting_owner": "Japan Post Holdings Co., Ltd.",
       "reporting_owner_cik": "0001783464",
@@ -40,18 +64,6 @@
       "transaction_price": "113.74",
       "transaction_type": "S",
       "shares_after_transaction": "49762649"
-    },
-    {
-      "id": 118,
-      "issuer_name": "AFLAC INC",
-      "reporting_owner": "Japan Post Holdings Co., Ltd.",
-      "reporting_owner_cik": "0001783464",
-      "reporting_owner_position": null,
-      "transaction_date": "2026-12-17",
-      "transaction_shares": "700",
-      "transaction_price": "112.73",
-      "transaction_type": "S",
-      "shares_after_transaction": "49783799"
     }
   ]
 }
