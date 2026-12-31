@@ -2,20 +2,32 @@
   "ticker": "EIX",
   "year": 2026,
   "quarter": 4,
-  "last_updated": "2026-10-20T13:27:37.971537",
-  "count": 1,
+  "last_updated": "2026-12-31T16:07:27.598752",
+  "count": 2,
   "transactions": [
     {
-      "id": 91,
+      "id": 18,
       "issuer_name": "EDISON INTERNATIONAL",
-      "reporting_owner": "Taylor Peter J.",
-      "reporting_owner_cik": "0001536528",
-      "reporting_owner_position": null,
-      "transaction_date": "2026-10-12",
-      "transaction_shares": "500",
-      "transaction_price": "55.5600",
-      "transaction_type": "S",
-      "shares_after_transaction": "33212"
+      "reporting_owner": "PIZARRO PEDRO",
+      "reporting_owner_cik": "0001210534",
+      "reporting_owner_position": "CEO",
+      "transaction_date": "2026-12-28",
+      "transaction_shares": "2792",
+      "transaction_price": null,
+      "transaction_type": "M",
+      "shares_after_transaction": "324677"
+    },
+    {
+      "id": 19,
+      "issuer_name": "EDISON INTERNATIONAL",
+      "reporting_owner": "Schilling Natalie K",
+      "reporting_owner_cik": "0001913748",
+      "reporting_owner_position": "SENIOR VP & CHIEF HR OFFICER",
+      "transaction_date": "2026-12-28",
+      "transaction_shares": "177",
+      "transaction_price": null,
+      "transaction_type": "M",
+      "shares_after_transaction": "16465"
     }
   ]
 }
